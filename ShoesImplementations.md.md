@@ -10,11 +10,11 @@ See README for many of them.
 
 There's a fun old pattern of naming experimental Shoes versions by colour:
 
-[Red Shoes](https://github.com/shoes/shoes) (Original Codebase)
-[White Shoes](https://github.com/pjfitzgibbons/blue_shoes/tree/feature/white_shoes_gui) (RSpec test Suite)
-[Blue Shoes](https://github.com/hacketyhack/blue_shoes) (Shoes on QT)
-[Green Shoes](https://github.com/ashbb/green_shoes) (Pure Ruby Shoes using GTK/Cairo)
-[Orange Shoes](https://github.com/ashbb/orange_shoes) (Apps “Compile” to HTML5 Canvas JS)
+* [Red Shoes](https://github.com/shoes/shoes) (Original Codebase)
+* [White Shoes](https://github.com/pjfitzgibbons/blue_shoes/tree/feature/white_shoes_gui) (RSpec test Suite)
+* [Blue Shoes](https://github.com/hacketyhack/blue_shoes) (Shoes on QT)
+* [Green Shoes](https://github.com/ashbb/green_shoes) (Pure Ruby Shoes using GTK/Cairo)
+* [Orange Shoes](https://github.com/ashbb/orange_shoes) (Apps “Compile” to HTML5 Canvas JS)
 
 ## App Portability
 
