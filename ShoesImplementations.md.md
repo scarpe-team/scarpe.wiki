@@ -6,8 +6,6 @@ You can find some of them listed in [our README](https://github.com/scarpe-team/
 
 See README for many of them.
 
-* AshBB's [Green Shoes](https://github.com/ashbb/green_shoes/) [(docs)](http://ashbb.github.io/green_shoes/Red_Shoes_and_Green_Shoes.html)
-
 There's a fun old pattern of naming experimental Shoes versions by colour:
 
 * [Red Shoes](https://github.com/shoes/shoes) (Original Codebase)
@@ -15,6 +13,10 @@ There's a fun old pattern of naming experimental Shoes versions by colour:
 * [Blue Shoes](https://github.com/hacketyhack/blue_shoes) (Shoes on QT)
 * [Green Shoes](https://github.com/ashbb/green_shoes) (Pure Ruby Shoes using GTK/Cairo)
 * [Orange Shoes](https://github.com/ashbb/orange_shoes) (Apps “Compile” to HTML5 Canvas JS)
+
+There's a Shoes-based presentation library:
+
+* [Shoes-Presentation](https://github.com/PragTob/shoes_presentation)
 
 ## App Portability
 
