@@ -14,4 +14,6 @@ Most small apps will basically run on whatever Shoes implementation you want. Sh
 
 Some Shoes apps use less-common features, or features whose API changed from (e.g.) Shoes Classic to Shoes4. Those apps will only be compatible with some Shoes implementations and not others.
 
+If your Shoes app cares a lot about exactly where each part shows up on screen, that will probably change the portability story too. Green Shoes, for instance, needs explicit widths, and its automatic widths don't necessarily match Classic Shoes. Scarpe uses HTML formatting for Webview, which changes a lot of rules about what shows up where. We're working on it -- but even if we get to match other Shoes versions pretty closely, that kind of thing varies between ***other*** implementations too, not just Scarpe.
+
 Portability is a deep topic. Not only the Shoes implementation matters, but also whether the app uses gems, local-machine libraries, command-line utilities or OS-specific or Ruby-specific features that may not be available on all platforms. There have been Shoes implementations on many OSes, several different Rubies, and for many years. There's also a difference between ***running*** a Shoes app ("hey, it works for me!") and ***packaging*** a Shoes app ("yeah, but we need to make sure everybody who runs the final version has a copy of caffeinate they can run!")
