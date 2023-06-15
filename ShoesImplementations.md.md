@@ -1,0 +1,17 @@
+There are many different Shoes implementations that various groups have written over the years. Scarpe is ours.
+
+You can find some of them listed in [our README](https://github.com/scarpe-team/scarpe), such as _why's original Shoes, plus later versions like Shoes3 and Shoes4 with very similar -- but slightly different -- APIs.
+
+## Implementations
+
+See README for many of them.
+
+* AshBB's [Green Shoes](https://github.com/ashbb/green_shoes/) [(docs)](http://ashbb.github.io/green_shoes/Red_Shoes_and_Green_Shoes.html)
+
+## App Portability
+
+Most small apps will basically run on whatever Shoes implementation you want. Shoes apps tend to be simple, small, and not too picky about exactly where each pixel goes. That's perfect for using a portable UI language.
+
+Some Shoes apps use less-common features, or features whose API changed from (e.g.) Shoes Classic to Shoes4. Those apps will only be compatible with some Shoes implementations and not others.
+
+Portability is a deep topic. Not only the Shoes implementation matters, but also whether the app uses gems, local-machine libraries, command-line utilities or OS-specific or Ruby-specific features that may not be available on all platforms. There have been Shoes implementations on many OSes, several different Rubies, and for many years. There's also a difference between ***running*** a Shoes app ("hey, it works for me!") and ***packaging*** a Shoes app ("yeah, but we need to make sure everybody who runs the final version has a copy of caffeinate they can run!")
