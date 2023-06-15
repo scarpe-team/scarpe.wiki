@@ -9,4 +9,5 @@ Scarpe is a reimplementation of [Shoes](http://shoesrb.com/) using Webview and a
 
 [Video walkthrough of the Scarpe code, June 2023](https://drive.google.com/file/d/1RQ4pnGF7Q39SX1fDdcPpuwExv2eDWXbd/view?pli=1)
 
-* [DisplayServiceSeparation](DisplayServiceSeparation.md)
+* [Display Service Separation](DisplayServiceSeparation.md)
+* [Shoes and Display Events](ScarpeEvents.md)
