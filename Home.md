@@ -1,0 +1,9 @@
+Welcome to the Scarpe wiki!
+
+Scarpe is a reimplementation of [Shoes](http://shoesrb.com/) using Webview and a modular backend. Shoes is a friendly little Ruby-based API. It's designed to make UI apps, full of windows and lists and text, in the same way that Ruby on Rails is designed to make web applications that run on a server and use a browser.
+
+## Scarpe Design Notes
+
+[Video walkthrough of the Scarpe code, June 2023](https://drive.google.com/file/d/1RQ4pnGF7Q39SX1fDdcPpuwExv2eDWXbd/view?pli=1)
+
+* [DisplayServiceSeparation](DisplayServiceSeparation.html)
