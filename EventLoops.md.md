@@ -33,3 +33,34 @@ $p.replace("YUP")
 ~~~
 
 It waits about ten seconds before even the window shows up... And the just shows "YUP". So: it would appear that Shoes3 starts the loop and allows you to modify widgets for a significant amount of time before displaying the results. That's one very reasonable way to deal with the tradeoffs. It also means Shoes does *not* display the window the moment it finishes executing the Shoes.app block. Maybe it doesn't show it until it reaches the end of the source file, using at_exit or similar?
+
+Of course, it's not entirely clear how control moves. For instance, here's an excerpt from the Shoes3 Git repo:
+
+~~~
+VALUE shoes_app_window(int argc, VALUE *argv, VALUE self, VALUE owner) {
+  // ... (Many lines cut) ...
+    if (shoes_world->mainloop)
+        shoes_app_open(app_t, url);
+    return app;
+}
+~~~
+
+That would *appear* to be changing how opening a Shoes app works... depending on whether there's already a main loop running for a Shoes app (e.g. the Shoes splash app.) Shoes has a few tricks that really look like it's fine to run a Shoes app midway through a different Shoes app and it'll roll with it. It also looks like opening a new window may be implemented as "start a new Shoes app in the same process."
+
+Here's how Shoes3 runs another event loop entry point:
+
+~~~
+shoes_code shoes_app_loop() {
+    if (shoes_world->mainloop)
+        return SHOES_OK;
+
+    shoes_world->mainloop = TRUE;
+    INFO("RUNNING LOOP.\n");
+    shoes_native_loop();
+    return SHOES_OK;
+}
+~~~
+
+Basically: don't run a main loop if there's already one running, and then run a native (that is, GTK+-specific, Cocoa-specific, etc) main loop. Which, again, seems to "merge" conceptually-multiple main loops in some cases. Maybe not? It's hard to be sure.
+
+The app-init logic in Shoes3 is beyond my ability to easily evaluate. I've tracked as far as "here's where the block passed to Shoes.app winds up" (the instance eval is in shoes_app_run). But it doesn't look designed to run with a "normal" init process where you run the program from the command line directly as a plain Ruby source file. It's not so much using at_exit as its being loaded into a different long-running process that's already doing its thing.
