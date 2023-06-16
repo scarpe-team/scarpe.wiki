@@ -10,7 +10,7 @@ The Scarpe::App widget initially receives control of the event loop, and sends a
 
 ## Shoes Limitations
 
-I haven't found any Shoes apps that expect to execute code ***after*** the Shoes.app block. So I suspect that never returns, at least until the program is basically over.
+I haven't found any Shoes apps that expect to execute code ***after*** the Shoes.app block. So I suspect that never returns in some implementations, at least until the program is basically over. But in Shoes3 it seems to run code after the block, so I guess Shoes3 just starts going immediately? More testing would help here.
 
 Shoes tends to use animate() and similar event-based methods of constant updating. I suspect that means that Shoes basically requires the Shoes.app block to finish reasonably promptly, and then it will handle events using its own event loop *after* that completes. Certainly you'd expect some Shoes implementations to work that way, given the wide variety of them, and how few Shoes apps seem to make modifications to objects directly in the main flow of that block.
 
