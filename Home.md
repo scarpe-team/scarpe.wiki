@@ -12,3 +12,4 @@ Scarpe is a reimplementation of [Shoes](http://shoesrb.com/) using Webview and a
 * [Display Service Separation](DisplayServiceSeparation.md)
 * [Shoes and Display Events](ScarpeEvents.md) - includes some sync/async discussion
 * [Event Loops](EventLoops.md)
+* [Timeouts and handlers](TimeoutsAndHandlers) - the restrictions of a cooperative evented approach
