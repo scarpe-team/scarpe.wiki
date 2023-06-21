@@ -14,6 +14,14 @@ A better design would be to have a single "Shoes events" subscription object and
 
 Scarpe tries to have Shoes events be the ones that the Shoes widgets see and send, while the Display events are only for the Display library's internal use. Right now it does a very poor job of that (see same issue above.)
 
+## Scarpe Event Ordering
+
+Scarpe does *not* guarantee what order events are received in if you have multiple bindings. If you bind to :any event and to a particular event too, you will get both... in some order, but no guarantees.
+
+If a bound event handler gets an event and then sends a different event as a result... Some bindings may receive the first event, then everybody gets the second event, then the remainder of will get the first event.
+
+Certain events, especially the "run" events, don't terminate. That means that this event, or events that would be sent in response to it, may be completely lost in some situations. For now, that probably means that you shouldn't send Shoes events in response to the "run" event or other events that never return/complete.
+
 ## Events, Sync, and Async: Some Quick Definitions
 
 A "synchronous" or "sync" operation takes place when you tell it to, like an API call. You say "call this method," the method gets called, and it won't return control to you until it's done. If it makes another synchronous call (e.g. calls another method) then you'll be waiting until that finishes, too. A synchronous method can return a value, and as soon as it returns you can usually check whether it had any errors or other difficulties. After you've called a synchronous operation it's done and you can check its results and go on with your day.
