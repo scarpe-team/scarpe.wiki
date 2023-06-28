@@ -95,6 +95,21 @@ text category
     bg
     link
     span
+
+builtin category (available everywhere, not just Shoes::App)
+    alert
+    confirm / confirm?
+    info
+    debug
+    warn
+    error
+    ask_open_file
+    ask_save_file
+    ask_open_folder
+    ask_save_folder
+    ask
+    ask_color
+    font
 ```
 
 ## Shoes3
