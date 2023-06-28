@@ -18,3 +18,7 @@ Scarpe is a reimplementation of [Shoes](http://shoesrb.com/) using Webview and a
 
 * [Possible Libraries/Platforms](DisplayServiceLibraries.md)
 * For underlying libraries: [Layout and Vector APIs](LayoutAndVectorAPIs.md)
+
+## Testing Notes
+
+* [CatsCradle and Fiber-Based Testing](CatsCradleFiberBased.md)
