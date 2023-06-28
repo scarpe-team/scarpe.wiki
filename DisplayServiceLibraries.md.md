@@ -11,3 +11,5 @@ There are a number of cross-platform libraries in existence. Some have Ruby bind
 * Qt has bindings, but no longer maintained
 * FOX/fxwindows has a Ruby binding, but it's fairly out of date
 * wxWindows has a Ruby binding, but it's long out of date; there's a fork, also long out of date
+
+See also [other Shoes implementations](ShoesImplementations.md), which could provide an excellent jumping-off point for starting with some of these. It's also worth checking for a Glimmer DSL for anything here. It's not usually a drop-in perfect fit for what we're doing, but it can show us a lot of the hard parts and how Glimmer got around them.
