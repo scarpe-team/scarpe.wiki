@@ -118,6 +118,8 @@ Shoes-Core has an [InternalApp object](https://github.com/shoes/shoes4/blob/main
 
 Shoes3 starts from the original 2007 _why code, so there's lots of fun stuff, including some API methods I don't recognise from more recent Shoes -- "markup", "imagesize" and "skew" don't seem to make it into Shoes4 Shoes-Core for instance. Though maybe those were only in the Canvas API? I don't have a great feel for exactly what methods were available where in Shoes yet, especially old Shoes.
 
+There are various current things in Shoes3 that are also not in Shoes4. Elements like "plot", "svg" and "chart_series", for instance.
+
 Markup seems to have been dropped by the Shoes3 time, but skew seems to still exist on canvas, and images, and possibly other things.
 
 Shoes seems to define a lot under Shoes::Types, which is a module originally just named "Shoes" and then the constant is immediately removed and it gets re-bound to Shoes::Types. But there's also a Shoes class... which seems to include the Shoes (which is also Shoes::Types) module, and inherit from Shoes::Canvas? It's a weird setup. It's all done in Ruby's C API, the same one used by native extensions.
