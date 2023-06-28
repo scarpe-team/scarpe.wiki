@@ -112,6 +112,8 @@ builtin category (available everywhere, not just Shoes::App)
     font
 ```
 
+Shoes-Core has an [InternalApp object](https://github.com/shoes/shoes4/blob/main/shoes-core/lib/shoes/internal_app.rb) which does a lot of the Scarpe::App-style tracking of important things like width, window title, etc. The App object is pretty much purely for the DSL interface.
+
 ## Shoes3
 
 Shoes3 starts from the original 2007 _why code, so there's lots of fun stuff, including some API methods I don't recognise from more recent Shoes -- "markup", "imagesize" and "skew" don't seem to make it into Shoes4 Shoes-Core for instance. Though maybe those were only in the Canvas API? I don't have a great feel for exactly what methods were available where in Shoes yet, especially old Shoes.
@@ -121,3 +123,5 @@ Markup seems to have been dropped by the Shoes3 time, but skew seems to still ex
 Shoes seems to define a lot under Shoes::Types, which is a module originally just named "Shoes" and then the constant is immediately removed and it gets re-bound to Shoes::Types. But there's also a Shoes class... which seems to include the Shoes (which is also Shoes::Types) module, and inherit from Shoes::Canvas? It's a weird setup. It's all done in Ruby's C API, the same one used by native extensions.
 
 Flow seems to inherit from the Shoes app class. So do Stack, Mask and Widget.
+
+Pretty much everything under Shoes.app is executed in the context of Shoes::App. So methods like "flow" and "stack" alter the slot data structures, but don't change self.
