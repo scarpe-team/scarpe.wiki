@@ -26,6 +26,8 @@ It would absolutely be worth a systematic attempt to get a list of what widgets 
 
 While reading any of the Shoes implementations could get us some of that, Shoes-Core is interesting in how similar its basic idea is to what we're doing. I assume we could learn a lot.
 
+The Shoes4 Git history starts by adding the files from Brown Shoes to some from White Shoes, but doesn't go back to the original _why code of (e.g.) Shoes3.
+
 ## App Portability
 
 Most small apps will basically run on whatever Shoes implementation you want. Shoes apps tend to be simple, small, and not too picky about exactly where each pixel goes. That's perfect for using a portable UI language.
