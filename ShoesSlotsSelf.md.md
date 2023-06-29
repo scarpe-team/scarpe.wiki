@@ -38,7 +38,7 @@ Based on both Shoes-Core and Shoes3, I'll say: when a new slot object is created
 
 ## Pushing Sounds Fragile
 
-You might reasonably say, wait, if a slot just pushes itself and first and pops itself after, can we add anything to it after its block is done? In Shoes yeah, definitely.
+You might reasonably say, wait, if a slot just pushes itself and first and pops itself after, can we add anything to it after its block is done? In Shoes3 yeah, definitely.
 
 Here, look:
 
