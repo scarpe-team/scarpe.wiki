@@ -67,6 +67,12 @@ This is a little confusing because:
 * calling "button" on the object returned by that slot will make the button show up in that slot
 * but when you call "button" inside that block, you're calling it on your Shoes::App, not the slot's own object
 
+## Your Inner App
+
+Because Shoes::App is so tied through the API, the various Shoes apps all seem to distinguish between Shoes::App-the-DSL-object and the internal app. Though they all do it in slightly different ways. Shoes4 uses Shoes::App/Shoes::InternalApp. Shoes3 uses Shoes::App/Shoes::Canvas. Scarpe uses App/DocumentRoot.
+
+This makes some sense. Since Scarpe::App is a DSL and interface object, some of the heavy lifting is likely to be better done elsewhere.
+
 ## Widgets
 
 So if that's Shoes::App and various Shoes slots, how do Widgets work? A slot (e.g. a Shoes::Flow) inherites from Shoes::Widget. But you can also create a widget outside Shoes::App. How does that work?
