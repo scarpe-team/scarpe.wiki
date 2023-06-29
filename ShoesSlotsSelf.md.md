@@ -66,3 +66,35 @@ This is a little confusing because:
 * when you call "button" in the block of a slot, the button shows up in that slot
 * calling "button" on the object returned by that slot will make the button show up in that slot
 * but when you call "button" inside that block, you're calling it on your Shoes::App, not the slot's own object
+
+## Widgets
+
+So if that's Shoes::App and various Shoes slots, how do Widgets work? A slot (e.g. a Shoes::Flow) inherites from Shoes::Widget. But you can also create a widget outside Shoes::App. How does that work?
+
+Here, let's try this in Shoes3:
+
+```
+File.unlink("/tmp/shoesy_stuff.txt") rescue nil
+def printish(msg)
+  $stderr.puts msg
+  File.open("/tmp/shoesy_stuff.txt", "a") do |f|
+    f.write(msg + "\n")
+  end
+end
+
+class Twinsies < Shoes::Widget
+  def initialize(text) # In Shoes4 this changes to initialize_widget
+    printish "Whoah, where are we? #{self.inspect} #{self.class} #{self.class.ancestors}"
+    para text
+    para em(text)
+  end
+end
+
+Shoes.app do
+  twinsies "Hello!"
+end
+```
+
+This shows us that when we call para there, we're in a Twinsies object instance, of class Twinsies, and that inherits from Shoes::Widget, Shoes::Canvas, Shoes::Basic and more. But basically, it seems to be a Shoes slot (remember a Widget acts like a Flow for its contents), and the self is the slot object (Twinsies), not the Shoes::App.
+
+Which would imply that you *cannot* use your instance variables from your Shoes.app in widgets. They get their own instance variables and can't share them.
