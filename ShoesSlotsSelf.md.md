@@ -60,3 +60,9 @@ end
 ```
 
 In the button handler for "Clickity", notice that we add two paras. One goes after the Clickity-button in the flow and adds sidewise. But the other ("Wherity?") shows up at the bottom, after the stacks and flows. So just like we can save a button to mess with it later, we can save a reference to a slot (stack, flow, etc) to mess with it later. But that block still runs with "self" being your app. But your app remembers the current slot. To mess with a slot after its block is finished, you save a reference to it. Just like to mess with a button or para after you make it, save a reference to it.
+
+This is a little confusing because:
+
+* when you call "button" in the block of a slot, the button shows up in that slot
+* calling "button" on the object returned by that slot will make the button show up in that slot
+* but when you call "button" inside that block, you're calling it on your Shoes::App, not the slot's own object
