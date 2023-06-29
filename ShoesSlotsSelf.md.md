@@ -35,3 +35,28 @@ Note: as of this writing in June 2023, Scarpe does *not* do this. Scarpe has sev
 You can find other types of objects. For instance, the object returned by "button" there inspects as "(Shoes::Types::Button)". And you need an object that knows which button it belongs to so it can be used to change button text, set up new click handlers and so on.
 
 Based on both Shoes-Core and Shoes3, I'll say: when a new slot object is created, it "pushes" itself onto a stack of slots. And then newly-created widgets can be added to the current "uppermost" slot, such as the stack you're currently creating.
+
+## Pushing Sounds Fragile
+
+You might reasonably say, wait, if a slot just pushes itself and first and pops itself after, can we add anything to it after its block is done? In Shoes yeah, definitely.
+
+Here, look:
+
+```
+Shoes.app do
+  para "Top"
+  stack do
+    title "In stack!"
+    @f = flow do
+      button "Clickity" do
+        para "Wherity?"
+        @f.para "Addity"
+      end
+      para "Hrm"
+      puts "Flow: " + @f.inspect
+    end
+  end
+end
+```
+
+In the button handler for "Clickity", notice that we add two paras. One goes after the Clickity-button in the flow and adds sidewise. But the other ("Wherity?") shows up at the bottom, after the stacks and flows. So just like we can save a button to mess with it later, we can save a reference to a slot (stack, flow, etc) to mess with it later. But that block still runs with "self" being your app. But your app remembers the current slot. To mess with a slot after its block is finished, you save a reference to it. Just like to mess with a button or para after you make it, save a reference to it.
