@@ -13,6 +13,7 @@ There's a fun old pattern of naming experimental Shoes versions by colour:
 * [Blue Shoes](https://github.com/hacketyhack/blue_shoes) (Shoes on QT)
 * [Green Shoes](https://github.com/ashbb/green_shoes) (Pure Ruby Shoes using GTK/Cairo)
 * [Orange Shoes](https://github.com/ashbb/orange_shoes) (Apps “Compile” to HTML5 Canvas JS)
+* Brown Shoes -- apparently this was the basis of Shoes4? So my guess is Shoes-on-swt
 
 There's a Shoes-based presentation library:
 
