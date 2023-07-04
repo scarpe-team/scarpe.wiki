@@ -127,3 +127,177 @@ Shoes seems to define a lot under Shoes::Types, which is a module originally jus
 Flow seems to inherit from the Shoes app class. So do Stack, Mask and Widget.
 
 Pretty much everything under Shoes.app is executed in the context of Shoes::App. So methods like "flow" and "stack" alter the slot data structures, but don't change self.
+
+In the Shoes3 code, there's a macro RUBY_M that is used to add API calls to Shoes::App and Shoes::Canvas. So that will show us (most?) top-level Shoes API calls:
+
+```c
+types/spinner.c
+18:    RUBY_M("+spinner", spinner, -1);
+
+types/radio.c
+18:    RUBY_M("+radio", radio, -1);
+
+types/slider.c
+18:    RUBY_M("+slider", slider, -1);
+
+types/edit_line.c
+20:    RUBY_M("+edit_line", edit_line, -1);
+
+types/list_box.c
+20:    RUBY_M("+list_box", list_box, -1);
+
+types/download.c
+32:    RUBY_M("+download", download, -1);
+
+types/button.c
+16:    RUBY_M("+button", button, -1);
+
+types/menu.c
+23:    RUBY_M("+menu", menu, -1);
+
+types/check.c
+18:    RUBY_M("+check", check, -1);
+
+types/video.c
+40:    RUBY_M("+video_c", video, -1);
+
+types/switch.c
+20:    RUBY_M("+switch", switch, -1);
+
+types/systray.c
+16:    RUBY_M("+systray", systray, -1);
+
+types/edit_box.c
+20:    RUBY_M("+edit_box", edit_box, -1);
+
+types/timerbase.c
+24:    RUBY_M("+animate", animate, -1);
+25:    RUBY_M("+every", every, -1);
+26:    RUBY_M("+timer", timer, -1);
+
+types/text_link.c
+25:    RUBY_M(".link", link, -1);
+
+types/menuitem.c
+19:    RUBY_M("+menuitem", menuitem, -1);
+
+types/plot.c
+82:    RUBY_M("+plot", plot, -1);
+83:    RUBY_M("+chart_series", chart_series, -1);
+
+types/image.c
+102:    RUBY_M("+image", image, -1);
+103:    RUBY_M(".imagesize", imagesize, 1);
+105:    RUBY_M(".nostroke", nostroke, 0);
+106:    RUBY_M(".stroke", stroke, -1);
+107:    RUBY_M(".strokewidth", strokewidth, 1);
+108:    RUBY_M(".dash", dash, 1);
+109:    RUBY_M(".cap", cap, 1);
+110:    RUBY_M(".nofill", nofill, 0);
+111:    RUBY_M(".fill", fill, -1);
+112:    RUBY_M("+arc", arc, -1);
+113:    RUBY_M("+rect", rect, -1);
+114:    RUBY_M("+oval", oval, -1);
+115:    RUBY_M("+line", line, -1);
+116:    RUBY_M("+arrow", arrow, -1);
+117:    RUBY_M("+star", star, -1);
+118:    RUBY_M(".blur", blur, -1);
+119:    RUBY_M(".glow", glow, -1);
+120:    RUBY_M(".shadow", shadow, -1);
+121:    RUBY_M(".move_to", move_to, 2);
+122:    RUBY_M(".line_to", line_to, 2);
+123:    RUBY_M(".curve_to", curve_to, 6);
+124:    RUBY_M(".arc_to", arc_to, 6);
+125:    RUBY_M(".transform", transform, 1);
+126:    RUBY_M(".translate", translate, 2);
+127:    RUBY_M(".rotate", rotate, 1);
+128:    RUBY_M(".scale", scale, -1);
+129:    RUBY_M(".skew", skew, -1);
+
+types/progress.c
+17:    RUBY_M("+progress", progress, -1);
+
+types/event.c
+24:    RUBY_M("+shoesevent", shoesevent, -1);
+
+types/text.c
+51:    RUBY_M(".code", code, -1);
+52:    RUBY_M(".del", del, -1);
+53:    RUBY_M(".em", em, -1);
+54:    RUBY_M(".ins", ins, -1);
+55:    RUBY_M(".span", span, -1);
+56:    RUBY_M(".strong", strong, -1);
+57:    RUBY_M(".sub", sub, -1);
+58:    RUBY_M(".sup", sup, -1);
+
+types/menubar.c
+24:    RUBY_M("+menubar", menubar, -1);
+
+types/text_view.c
+29:    RUBY_M("+text_view", text_view, -1);
+
+types/textblock.c
+82:    RUBY_M("+para", para, -1);
+83:    RUBY_M("+banner", banner, -1);
+84:    RUBY_M("+title", title, -1);
+85:    RUBY_M("+subtitle", subtitle, -1);
+86:    RUBY_M("+tagline", tagline, -1);
+87:    RUBY_M("+caption", caption, -1);
+88:    RUBY_M("+inscription", inscription, -1);
+
+types/shape.c
+39:    RUBY_M("+shape", shape, -1);
+
+types/pattern.c
+35:    RUBY_M("+background", background, -1);
+36:    RUBY_M("+border", border, -1);
+
+types/svg.c
+71:    RUBY_M("+svg", svg, -1);
+79:    RUBY_M("+svghandle", svghandle, -1);
+```
+
+There's also a set of definitions that seem to be (only?) on Shoes::Canvas, similar but different:
+
+```c
+#define CANVAS_DEFS(f) \
+  f(".close", close, 0); \
+  f(".gutter", get_gutter_width, 0); \
+  f(".push", push, 0); \
+  f(".pop", pop, 0); \
+  f(".reset", reset, 0); \
+  f(".app", get_app, 0); \
+  f("+after", after, -1); \
+  f("+before", before, -1); \
+  f("+append", append, -1); \
+  f("+prepend", prepend, -1); \
+  f("+flow", flow, -1); \
+  f("+stack", stack, -1); \
+  f("+mask", mask, -1); \
+  f("+widget", widget, -1); \
+  f(".start", start, -1); \
+  f(".finish", finish, -1); \
+  f(".hover", hover, -1); \
+  f(".leave", leave, -1); \
+  f(".click", click, -1); \
+  f(".release", release, -1); \
+  f(".motion", motion, -1); \
+  f(".keydown", keydown, -1); \
+  f(".keypress", keypress, -1); \
+  f(".keyup", keyup, -1); \
+  f(".event", event, -1); \
+  f(".wheel", wheel, -1); \
+  f("+clear", clear_contents, -1); \
+  f(".visit", goto, 1); \
+  f(".mouse", mouse, 0); \
+  f(".cursor", get_cursor, 0); \
+  f(".cursor=", set_cursor, 1); \
+  f(".clipboard", get_clipboard, 0); \
+  f(".clipboard=", set_clipboard, 1); \
+  f(".owner", owner, 0); \
+  f(".window", window, -1); \
+  f(".dialog", dialog, -1); \
+  f(".window_plain", window_plain, 0); \
+  f(".dialog_plain", dialog_plain, 0); \
+  f("._snapshot", snapshot, -1); \
+```
