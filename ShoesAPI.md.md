@@ -301,3 +301,64 @@ There's also a set of definitions that seem to be (only?) on Shoes::Canvas, simi
   f(".dialog_plain", dialog_plain, 0); \
   f("._snapshot", snapshot, -1); \
 ```
+
+There are also styles available on various widgets. Here's some Shoes3 code implementing the various styles per-widget:
+
+```ruby
+  # complete list of styles
+  BASIC_S = [:left, :top, :right, :bottom, :width, :height, :attach, :hidden,
+             :displace_left, :displace_top, :margin, :margin_left, :margin_top,
+             :margin_right, :margin_bottom]
+  TEXT_S  = [:strikecolor, :undercolor, :font, :size, :family, :weight,
+             :rise, :kerning, :emphasis, :strikethrough, :stretch, :underline,
+             :variant]
+  MOUSE_S = [:click, :motion, :release, :hover, :leave]
+  KEY_S   = [:keydown, :keypress, :keyup]
+  COLOR_S = [:stroke, :fill]
+
+  { Background => [:angle, :radius, :curve, *BASIC_S],
+    Border     => [:angle, :radius, :curve, :strokewidth, *BASIC_S],
+    Canvas     => [:scroll, :start, :finish, *(KEY_S | MOUSE_S | BASIC_S)],
+    Check      => [:click, :checked, *BASIC_S],
+    Radio      => [:click, :checked, :group, *BASIC_S],
+    EditLine   => [:change, :secret, :text, *BASIC_S],
+    EditBox    => [:change, :text, *BASIC_S],
+    Effect     => [:radius, :distance, :inner, *(COLOR_S | BASIC_S)],
+    Image      => MOUSE_S | BASIC_S,
+    ListBox    => [:change, :items, :choose, *BASIC_S],
+    # Pattern    => [:angle, :radius, *BASIC_S],
+    Progress   => BASIC_S,
+    Shape      => COLOR_S | MOUSE_S | BASIC_S,
+    TextBlock  => [:justify, :align, :leading, *(COLOR_S | MOUSE_S | TEXT_S | BASIC_S)],
+    Text       => COLOR_S | MOUSE_S | TEXT_S | BASIC_S }
+```
+
+And then there are Shoes symbols, which are marked as broken and finicky. Not 100% sure what they do. But it's another list that seem to act like method calls and/or keywords sometimes.
+
+```c
+#define SYMBOL_DEFS(f) f(bind); f(gsub); f(keys); f(update); f(merge); \
+  f(new); f(URI); f(now); f(debug); f(info); f(warn); f(error); f(run); \
+  f(to_a); f(to_ary); f(to_f); f(to_i); f(to_int); f(to_s); f(to_str); \
+  f(align); f(angle); f(angle1); f(angle2); f(arrow); f(autoplay); f(begin); \
+  f(body); f(cancel); f(call); f(center); f(change); f(choose); f(click); \
+  f(corner); f(curve); f(distance); f(displace_left); f(displace_top); \
+  f(downcase); f(draw); f(emphasis); f(end); f(family); f(fill); f(finish); \
+  f(font); f(fraction); f(fullscreen); f(group); f(headers); \
+  f(hidden); f(host); f(hover); f(href); f(insert); f(inner); f(items); \
+  f(justify); f(kerning); f(keydown); f(keypress); f(keyup); f(match); \
+  f(method); f(motion); f(leading); f(leave); f(ok); f(outer); f(path); \
+  f(points); f(port); f(redirect); f(release); f(request_uri); f(rise); \
+  f(scheme); f(save); f(size); f(state); f(wheel); f(scroll); f(stretch); \
+  f(strikecolor); f(strikethrough); f(stroke); f(start); f(attach); f(title); \
+  f(top); f(right); f(bottom); f(left); f(up); f(down); f(height); \
+  f(minheight); f(remove); f(resizable); f(strokewidth); f(cap); f(widget); \
+  f(width); f(minwidth); f(marker); f(margin); f(margin_left); f(margin_right); \
+  f(margin_top); f(margin_bottom); f(radius); f(secret); f(blur); f(glow); \
+  f(shadow); f(arc); f(rect); f(oval); f(line); f(star); f(project); f(round); \
+  f(square); f(undercolor); f(underline); f(variant); f(weight); f(wrap); \
+  f(dash); f(nodot); f(onedot); f(donekey); f(volume); f(bg_color); \
+  f(decorated); f(opacity); f(cache); f(event); f(btn_activate); \
+  f(menus);  f(monitor); \
+  f(arrow_cursor); f(watch_cursor); f(text_cursor); f(hand_cursor);
+```
+
