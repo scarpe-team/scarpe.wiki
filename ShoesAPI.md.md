@@ -362,3 +362,44 @@ And then there are Shoes symbols, which are marked as broken and finicky. Not 10
   f(arrow_cursor); f(watch_cursor); f(text_cursor); f(hand_cursor);
 ```
 
+And Shoes3 has a bunch of methods defined on Kernel using rb_define_method(rb_mKernel):
+
+```
+    // from ruby.c
+    // quit and exit aren't defined *here* by default, but there's a shoes_exit_setup that defines them.
+    //rb_define_method(rb_mKernel, "quit", CASTHOOK(shoes_app_quit), 0);
+    //rb_define_method(rb_mKernel, "exit", CASTHOOK(shoes_app_quit), 0);
+    rb_define_method(rb_mKernel, "secret_exit_hook", CASTHOOK(shoes_exit_setup),0); //unused?
+
+    rb_define_method(rb_mKernel, "debug", CASTHOOK(shoes_canvas_debug), 1);
+    rb_define_method(rb_mKernel, "info", CASTHOOK(shoes_canvas_info), 1);
+    rb_define_method(rb_mKernel, "warn", CASTHOOK(shoes_canvas_warn), 1);
+    rb_define_method(rb_mKernel, "error", CASTHOOK(shoes_canvas_error), 1);
+
+    cFlow       = rb_define_class_under(cTypes, "Flow", cShoes);
+    cStack      = rb_define_class_under(cTypes, "Stack", cShoes);
+    cMask       = rb_define_class_under(cTypes, "Mask", cShoes);
+    cWidget     = rb_define_class_under(cTypes, "Widget", cShoes);
+
+    rb_define_method(cApp, "method_missing", CASTHOOK(shoes_app_method_missing), -1);
+
+    rb_define_method(rb_mKernel, "alert", CASTHOOK(shoes_dialog_alert), -1);
+    rb_define_method(rb_mKernel, "ask", CASTHOOK(shoes_dialog_ask), -1);
+    rb_define_method(rb_mKernel, "confirm", CASTHOOK(shoes_dialog_confirm), -1);
+    rb_define_method(rb_mKernel, "ask_color", CASTHOOK(shoes_dialog_color), 1);
+    rb_define_method(rb_mKernel, "ask_open_file", CASTHOOK(shoes_dialog_open), -1);
+    rb_define_method(rb_mKernel, "ask_save_file", CASTHOOK(shoes_dialog_save), -1);
+    rb_define_method(rb_mKernel, "ask_open_folder", CASTHOOK(shoes_dialog_open_folder), -1);
+    rb_define_method(rb_mKernel, "ask_save_folder", CASTHOOK(shoes_dialog_save_folder), -1);
+    rb_define_method(rb_mKernel, "font", CASTHOOK(shoes_font), 1);
+
+    // From types/color.c
+    rb_define_method(rb_mKernel, "rgb", CASTHOOK(shoes_color_rgb), -1);
+    rb_define_method(rb_mKernel, "gray", CASTHOOK(shoes_color_gray), -1);
+    rb_define_method(rb_mKernel, "rgb", CASTHOOK(shoes_color_rgb), -1);
+    rb_define_method(rb_mKernel, "gray", CASTHOOK(shoes_color_gray), -1);
+    rb_define_method(rb_mKernel, "gradient", CASTHOOK(shoes_color_gradient), -1);
+
+    // from types/pattern.c
+    rb_define_method(rb_mKernel, "pattern", CASTHOOK(shoes_pattern_method), 1);
+```
