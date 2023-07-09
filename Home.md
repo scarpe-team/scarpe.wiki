@@ -26,7 +26,3 @@ This includes older Shoes API research, things that are true in some Shoes imple
 
 * [Possible Libraries/Platforms](DisplayServiceLibraries.md)
 * For underlying libraries: [Layout and Vector APIs](LayoutAndVectorAPIs.md)
-
-## Testing Notes
-
-* [CatsCradle and Fiber-Based Testing](CatsCradleFiberBased.md)
