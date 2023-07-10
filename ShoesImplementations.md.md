@@ -35,6 +35,8 @@ While reading any of the Shoes implementations could get us some of that, Shoes-
 
 The Shoes4 Git history starts by adding the files from Brown Shoes to some from White Shoes, but doesn't go back to the original _why code of (e.g.) Shoes3.
 
+While Scarpe's core portable Shoes DSL mostly communicates via signals and properties with its backend, Shoes4 takes the much more standard approach of creating a GUI backend object and calling methods on it.
+
 ## App Portability
 
 Most small apps will basically run on whatever Shoes implementation you want. Shoes apps tend to be simple, small, and not too picky about exactly where each pixel goes. That's perfect for using a portable UI language.
