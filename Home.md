@@ -15,6 +15,10 @@ Scarpe is a reimplementation of [Shoes](http://shoesrb.com/) using Webview and a
 * [Event Loops](EventLoops.md)
 * [Timeouts and handlers](TimeoutsAndHandlers) - the restrictions of a cooperative evented approach
 
+## Working on Scarpe
+
+* [Using YARD for Documentation](YARDDocs.md)
+
 ## Shoes API (not necessarily Scarpe)
 
 This includes older Shoes API research, things that are true in some Shoes implementations but not others, and of course also things that are broadly true including in Scarpe.
