@@ -12,6 +12,14 @@ One reason YARD is good at documenting Ruby is that it's very extensible. If you
 
 It's also possible to [extend YARD's output format](https://github.com/lsegal/yard/blob/main/docs/Templates.md) for more context- and output-specific effects, but that's more involved and, as a rule, more difficult.
 
+## YARD Types
+
+YARD encourages labelling params, return values, blocks, etc with the types they accept and return. But also, this is Ruby. YARD has a spec for types, and it an be a bit freeform. It is *not* the same as Sorbet or RBI -- YARD uses an older syntax.
+
+But here's an interactive type parser for YARD, along with various examples:
+
+* https://yardoc.org/types
+
 ## When to Use YARD vs Wiki
 
 The Wiki is great for design notes, internal notes and things that are mostly interesting to the Scarpe team. Shoes3 API notes are interesting to Scarpe designers, but not really to casual users.
