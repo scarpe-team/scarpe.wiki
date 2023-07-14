@@ -2,8 +2,15 @@
 
 * [Quick YARD cheat sheet](https://gist.github.com/chetan/1827484)
 * [YARD Getting Started Guide](https://rubydoc.info/gems/yard/file/docs/GettingStarted.md)
+* [More extensive YARD cheat sheet](https://gist.github.com/phansch/db18a595d2f5f1ef16646af72fe1fb0e)
 
 You can run yard locally by running "yardoc" or "yard doc" (they do the same thing) from the repo, and "yard server" to run a local YARD docs server at "http://localhost:8808".
+
+## YARD and Extensibility
+
+One reason YARD is good at documenting Ruby is that it's very extensible. If you have a method you can call that will create other methods or attributes, YARD may well have a way to express that. It can't pick up everything automatically, but you can give it hints. The way to do this is with what YARD calls ["directives" or "behavioral tags"](https://rubydoc.info/gems/yard/file/docs/Tags.md).
+
+It's also possible to [extend YARD's output format](https://github.com/lsegal/yard/blob/main/docs/Templates.md) for more context- and output-specific effects, but that's more involved and, as a rule, more difficult.
 
 ## When to Use YARD vs Wiki
 
