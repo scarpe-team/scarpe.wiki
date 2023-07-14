@@ -1,4 +1,4 @@
-# Using YARD for Documentation
+# Using YARD for Documentation
 
 * [Quick YARD cheat sheet](https://gist.github.com/chetan/1827484)
 * [YARD Getting Started Guide](https://rubydoc.info/gems/yard/file/docs/GettingStarted.md)
