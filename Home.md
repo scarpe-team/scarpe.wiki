@@ -12,6 +12,8 @@ Scarpe is a project to reimplement Shoes, and also a Webview-based display servi
 
 "Scarpe" means "shoes" in Italian, while "lacci" means "laces" or "shoelaces."
 
+Right now the Scarpe Webview display service doesn't really have a separate name. It's just the default display service in Scarpe -- really two of them, since it's one that runs Webview in-process (local Webview) and one that spawns a worker process that runs Webview (relay Webview).
+
 ## Scarpe Design Notes
 
 [Video walkthrough of the Scarpe code, June 2023](https://drive.google.com/file/d/1RQ4pnGF7Q39SX1fDdcPpuwExv2eDWXbd/view?pli=1)
