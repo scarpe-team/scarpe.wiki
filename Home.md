@@ -6,7 +6,7 @@ Scarpe is a reimplementation of [Shoes](http://shoesrb.com/) using Webview and a
 * [Shoes Implementations](ShoesImplementations.md)
 * [Web Archaeology](WebArchaeology.md) - various online sources of Shoes-related information
 
-## Scarpe and Lacci
+## Scarpe and Lacci
 
 Scarpe is a project to reimplement Shoes, and also a Webview-based display service. Lacci is the name of the display-independent Shoes DSL that was created as part of all this.
 
