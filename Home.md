@@ -31,8 +31,9 @@ Right now the Scarpe Webview display service doesn't really have a separate name
 
 This includes older Shoes API research, things that are true in some Shoes implementations but not others, and of course also things that are broadly true including in Scarpe.
 
+* [The Shoes API](ShoesAPI.md) as we understand it
 * [Shoes, Slots and Self](ShoesSlotsSelf.md)
-* [Shoes API Research](ShoesAPI.md)
+* [Shoes API Research](ShoesAPIResearch.md)
 
 ## Display Service Notes
 
