@@ -25,6 +25,12 @@ And various other Shoes implementations over time:
 * [Shoes-Atom](https://github.com/wasnotrice/shoes-atom) - JS backends using [Opal](https://github.com/opal/opal)
 * [Shoes-qt](https://github.com/wasnotrice/shoes-qt) - Qt-based, like Blue Shoes, for Shoes4 and Shoes-Core
 
+## Older Versions
+
+You'll occasionally see references to Raisins (Shoes 2.0), Policeman (3.1) and Federales (3.2). These are a roughly-continuous codebase from when _why started, and before the codebase change of Shoes4.
+
+This codebase is referred to as "Red Shoes."
+
 ## Shoes4 and Shoes-Core
 
 Shoes4 has a similar overall architecture to Scarpe - it separates the Shoes API from the display implementation (in their case it's SWT.) While it doesn't look easy to just drop Scarpe's implementation into Shoes4, there's a *lot* we could learn from what properties and styles they allow where and so on.
