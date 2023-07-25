@@ -39,7 +39,9 @@ You know what's in-theme for sound? MIDI! MIDI files could be Bloopsified! MIDI 
 
 Some of those bindings exist, but I don't know yet which ones are good. You could be the one to figure it out!
 
-## Concepts that May Be Helpful
+## Background that May Be Helpful
+
+### Concept: PCM Audio Format
 
 Humans have been recording sound for quite some time, and analysing it for even longer. That means there are a lot of ways it's been done. One of the most common breakdowns is frequency-based ("that's a middle C note at 256 Hz!") versus amplitude-based ("that middle C note is actually a single long sine wave that goes up and down 256 times per second, and we break each second into 44,100 samples!").
 
