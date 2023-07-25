@@ -36,3 +36,9 @@ You'll need Python 3.10+ if you're using an M1 Mac, and 3.6+ if you're using Int
 You know what's in-theme for sound? MIDI! MIDI files could be Bloopsified! MIDI controllers could be *awesome*. But we'd need to use FFI-or-something to Ruby-fy MIDI file loaders, libraries, etc., or find bindings people have already made.
 
 Some of those bindings exist, but I don't know yet which ones are good. You could be the one to figure it out!
+
+## Concepts that May Be Helpful
+
+Humans have been recording sound for quite some time, and analysing it for even longer. That means there are a lot of ways it's been done. One of the most common breakdowns is frequency-based ("that's a middle C note at 256 Hz!") versus amplitude-based ("that middle C note is actually a single long sine wave that goes up and down 256 times per second, and we break each second into 44,100 samples!").
+
+The most common way to encode sound files is by amplitude - so if the sound is loud at a particular time, the number is higher. This is often called Pulse Code Modulation (PCM). So if you see somebody (like FFMPEG) talking about PCM WAV files, they're talking about a raw encoding where they record a series of heights/loudnesses (amplitudes). There are other ways to encode, such as by frequency, which are less common. There's also a [long history](https://en.wikipedia.org/wiki/Pulse-code_modulation), which you may mercifully ignore for most purposes.
