@@ -18,6 +18,13 @@ You can install FFMPEG with "brew install ffmpeg" or roughly the same in your pa
 
 FFMPEG is awesome for converting audio formats, resampling, recording (if you know the duration you want) and a certain amount of filtering and processing. It's a command-line program, so you'll probably want to write chunks of PCM audio (simple loudness-based waveforms) to disk and then run FFMPEG with system(), backticks, etc.
 
+### PortAudio
+
+If Bloops is installed then PortAudio is working. It might make sense to create or grab a PortAudio binding so you can do other PortAudio stuff from Ruby. For instance:
+
+* [One example of a PortAudio binding for Ruby using FFI](https://github.com/nanki/ffi-portaudio)
+* [Example C code for how to do a 'record' button using PortAudio and write PCM WAV files](https://stackoverflow.com/questions/9163430/using-portaudio-wrapper-in-ruby-to-record-sound-to-wav)
+
 ### Basic-Pitch
 
 Wouldn't it be cool to get notes from a chunk of sound, so that you could chiptune-ify them with Bloops or pitch-shift them with FFMPEG or whatever? Spotify (no, not Shopify) has a little Python program called basic-pitch that you can install with Pip (Python's most common package manager) that will do that.
