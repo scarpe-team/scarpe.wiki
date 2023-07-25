@@ -1,5 +1,3 @@
-# HackDays July 2023
-
 Scarpe was expanded hugely for a Shopify Hack Days -- which included some non-Shopify folks too -- back in Feb of 2023.
 
 In July of 2023, there's a sound-and-music-themed Hack Days to expand it again. Woo!
