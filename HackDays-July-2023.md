@@ -8,6 +8,8 @@ You're not required to do things with sound or music, but we're trying to make s
 
 You can read up on Scarpe's [Bloopsaphone Support](BloopsaphoneAndSound.md) here. It works!
 
+Bloopsaphone is a basic chiptunes synthesizer. You can use it to turn strings of musical notes -- "E D C D E E E" -- into music. That one is "Mary Had a Little Lamb." Except that with simple synthesized instruments, everything sounds like old Nintendo boss fight music. So it's like the start of Mary Had a Little Lamb, except Mary and the lamb are going to be some kind of two-part boss fight, especially once you add another track.
+
 ## Other Fun Software
 
 Scarpe packages very simple chiptune synthesizer support in the form of Bloopsaphone, but little else. But you can use Scarpe with non-Scarpe software.
