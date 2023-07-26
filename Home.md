@@ -40,3 +40,7 @@ This includes older Shoes API research, things that are true in some Shoes imple
 
 * [Possible Libraries/Platforms](DisplayServiceLibraries.md)
 * For underlying libraries: [Layout and Vector APIs](LayoutAndVectorAPIs.md)
+
+## Other and Miscellaneous
+
+* [Hack Days July 2023](HackDays-July-2023.md)
