@@ -39,6 +39,9 @@ You know what's in-theme for sound? MIDI! MIDI files could be Bloopsified! MIDI 
 
 Some of those bindings exist, but I don't know yet which ones are good. You could be the one to figure it out!
 
+* [Here's an ancient one, circa 2001, from Roger Dannenberg](https://www.cs.cmu.edu/~rbd/software/midi.htm) and [a raw-interface version from 1999](https://ccrma.stanford.edu/~craig/articles/linuxmidi/).
+* [PortMedia was an attempt to build a bunch of stuff on PortAudio](https://portmedia.sourceforge.net/), and includes [PortMIDI](https://sourceforge.net/p/portmedia/wiki/portmidi/). It's old, but the group doing it is still active, so it might be workable still (or not.)
+
 ## Background that May Be Helpful
 
 ### Concept: PCM Audio Format
