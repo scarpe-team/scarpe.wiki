@@ -1,4 +1,4 @@
-## Shoes Events, Display Events, Scarpe Events
+## Scarpe Events
 
 Scarpe makes heavy use of the "Events" abstraction common to many GUI (and other) libraries. This is related to, but different from, Evented Programming a la Node.js or libuv.
 
@@ -8,11 +8,9 @@ This is a deep topic. I'll try to distinguish between Scarpe-specific informatio
 
 If you're thinking, "wait, what does that mean?" then you should read the later sections of this document and then come back to this one. Most of the rest of the document is about things that are generally true everywhere. This section is about what Scarpe does, very specifically.
 
-Scarpe has a singleton DisplayService object, which allows registering for Shoes events and Display events, by event name and by the target object of the event. [This isn't a fantastic design](https://github.com/scarpe-team/scarpe/issues/128) and it can be improved significantly, and it may be soon (I write this in June of 2023).
+Scarpe has a singleton DisplayService object, which allows registering for Shoes events, by event name and by the target object of the event. They can also pass arguments. These are used for Shoes/Lacci objects to send messages to the display service, and vice-versa.
 
-A better design would be to have a single "Shoes events" subscription object and a single "Display events" subscription object. Among other things this would make for *much* cleaner tests where you could easily clear all events by getting rid of the event-sub object instead of clearing everything in a global singleton used by everybody. Ew.
-
-Scarpe tries to have Shoes events be the ones that the Shoes widgets see and send, while the Display events are only for the Display library's internal use. Right now it does a very poor job of that (see same issue above.)
+Display services are allowed to have internal event systems as well (e.g. Webview display service does this with its ControlInterface.) But that's an implementation detail, and your Shoes apps shouldn't need to be aware of it.
 
 ## Scarpe Event Ordering
 
