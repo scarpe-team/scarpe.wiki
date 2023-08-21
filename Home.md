@@ -28,6 +28,7 @@ Right now the Scarpe Webview display service doesn't really have a separate name
 Why Shoes? Why Scarpe? Why _why?
 
 * [Scarpe Philosophy](ScarpePhilosophy.md)
+* [What's Useful to Work On?](ScarpeRoadmap.md)
 
 ## Working on Scarpe
 
