@@ -23,6 +23,12 @@ Right now the Scarpe Webview display service doesn't really have a separate name
 * [Event Loops](EventLoops.md)
 * [Timeouts and handlers](TimeoutsAndHandlers) - the restrictions of a cooperative evented approach
 
+## Philosophy
+
+Why Shoes? Why Scarpe? Why _why?
+
+* [Scarpe Philosophy](ScarpePhilosophy.md)
+
 ## Working on Scarpe
 
 * [Using YARD for Documentation](YARDDocs.md)
