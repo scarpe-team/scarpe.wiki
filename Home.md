@@ -6,6 +6,20 @@ Scarpe is a reimplementation of [Shoes](http://shoesrb.com/) using Webview and a
 * [Shoes Implementations](ShoesImplementations.md)
 * [Web Archaeology](WebArchaeology.md) - various online sources of Shoes-related information
 
+## Contributing
+
+"Where do I start? What's a good first issue?" Glad you asked!
+
+Some eternal good first issues:
+
+* [Write tests!](WritingTests.md)
+* [Write applications!](WritingScarpeApplications.md)
+* [Get examples to work!](GettingExamplesToWork.md)
+* [Write documentation!](WritingDocumentation.md)
+* [Fix bugs!](https://github.com/scarpe-team/scarpe/issues) - for this you can jump right in
+
+Eventually you can get into all kinds of interesting things. [Make progress](https://github.com/scarpe-team/scarpe/issues/166) on getting [Hackety-Hack](https://github.com/hacketyhack/hacketyhack) running? Write a [new display service](DisplayServiceLibraries.md)? Get a new platform working? [Make progress in a major direction?](ScarpeRoadmap.md) Up to you.
+
 ## Scarpe and Lacci
 
 Scarpe is a project to reimplement Shoes, and also a Webview-based display service. Lacci is the name of the display-independent Shoes DSL that was created as part of all this.
