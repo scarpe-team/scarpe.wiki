@@ -16,7 +16,7 @@ Some eternal good first issues:
 * [Write applications!](WritingScarpeApplications.md)
 * [Get examples to work!](GettingExamplesToWork.md)
 * [Write documentation!](WritingDocumentation.md)
-* [Fix bugs!](https://github.com/scarpe-team/scarpe/issues) - for this you can jump right in
+* [Fix bugs!](https://github.com/scarpe-team/scarpe/issues) - for this you can jump right in or check the [good first issue tag](https://github.com/scarpe-team/scarpe/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
 
 Eventually you can get into all kinds of interesting things. [Make progress](https://github.com/scarpe-team/scarpe/issues/166) on getting [Hackety-Hack](https://github.com/hacketyhack/hacketyhack) running? Write a [new display service](DisplayServiceLibraries.md)? Get a new platform working? [Make progress in a major direction?](ScarpeRoadmap.md) Up to you.
 
