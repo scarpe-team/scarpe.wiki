@@ -1,4 +1,4 @@
-# Writing Documentation
+# Writing Documentation
 
 Scarpe has its README, it has [API Docs](https://scarpe-team.github.io/scarpe/), it has this Wiki, it has old Shoes docs and there's no reason it couldn't have even more.
 
@@ -34,7 +34,7 @@ The Wiki can be a rich source of random information. It's great for information 
 
 All of those things are good candidates for "put it on a wiki page."
 
-## Old Shoes Docs
+## Old Shoes Docs
 
 The docs/static directory in the repo contains older Shoes manuals, mostly from the "Red Shoes" and _why era, long before Scarpe was written. That's good! We want Scarpe to be compatible with that! But also we don't go in and change them when Scarpe changes.
 
