@@ -65,4 +65,4 @@ This includes older Shoes API research, things that are true in some Shoes imple
 
 ## Other and Miscellaneous
 
-* [Hack Days July 2023](HackDays-July-2023.md)
+* [Hack Days July 2023](HackDays-July-2023)
