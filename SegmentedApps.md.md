@@ -35,8 +35,8 @@ If you have a single code segment, with or without front matter, Scarpe assumes 
 
 If you have two sections, Scarpe assumes one is a Shoes app and the other is test code.
 
-It will be, but is not (as of 23 Aug 2023,) possible to customise how different code segments are treated by setting fields in the front matter.
+It's possible to customise how different code segments are treated by setting fields in the front matter.
 
 ## Why Front Matter?
 
-Initially, no reason. Later it will allow you to customise how code segments are used, declare compatibility or incompatibility with various display services, declare gem dependencies for packaging and other "goes with the app" data.
+Front matter lets you choose the type of each code section, which lets you pick a loader -- for instance, whether that code section sets an environment variable, runs test code, specifies data or something else. Normally that's done by the display service, so the choices of section types are quite limited right now (August 2023.)
