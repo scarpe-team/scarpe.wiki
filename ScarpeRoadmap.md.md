@@ -12,7 +12,7 @@ We would like new people to be able to learn and use Scarpe. Here are some thing
 
 * ***Testing and Robustness***: if Scarpe works well and reliably, people will enjoy using it more and get fewer unpleasant surprises when they start to use it.
 * ***Completeness***: supporting all major Shoes functionality makes it easier to write apps. Supporting the original Shoes API makes it easier for people to use legacy examples and pick up coding Shoes again. It makes our old documentation more useful. It also makes for a good answer when people ask, "how do I do X?"
-* ***Polish***: if Scarpe looks good, people are more likely to want to use it. You play an instrument because the music sounds good to you. You write a program because you like something about it. A pretty, polished program is more appealing. A pretty, polished Scarpe is more appealing. There are a lot of pieces of Scarpe (e.g. how the basic widgets look) that can make a *huge* difference in how pretty a person's first Scarpe programs look.
+* ***Polish***: if Scarpe looks good, people are more likely to want to use it. You play an instrument because the music sounds good to you. You write a program because you like something about it. A pretty, polished program is more appealing. A pretty, polished Scarpe is more appealing. There are a lot of pieces of Scarpe (e.g. how the basic drawables look) that can make a *huge* difference in how pretty a person's first Scarpe programs look.
 * ***Portability***: it would really help if people could easily pick up Scarpe and start using it. An easy-to-use web-based display library or a Windows port would help that. How can we get Scarpe to be easily usable by more of the world's potential programmers?
 
 ## Utility
