@@ -18,5 +18,7 @@ What are some things that, as I write this, don't fully work?
 * Shoes cursors aren't implemented. Even just making them no-ops would be better than the current problem where the APIs don't exist and the examples crash. (Oct 2023)
 * Some constants aren't there. The info.rb example uses RELEASE_TYPE, which we don't have. Is that a useful constant or a useful example? What did that constant look like in Shoes Classic? You could figure it out and submit a PR. (Oct 2023)
 * We have .clear on Shoes slots, but not on the App object. This breaks examples like good/clock.rb. (Oct 2023)
+* We don't support debug/error to send messages to the Shoes console, or the Shoes console in general. (Oct 2023)
+* We don't support various chooser dialogs, such as ask_save_file or confirm. (Oct 2023)
 
 There are lots of others. Run an example under "legacy/not_checked" and it's extremely likely you'll find a problem.
