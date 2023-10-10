@@ -20,5 +20,6 @@ What are some things that, as I write this, don't fully work?
 * We have .clear on Shoes slots, but not on the App object. This breaks examples like good/clock.rb. (Oct 2023)
 * We don't support debug/error to send messages to the Shoes console, or the Shoes console in general. (Oct 2023)
 * We don't support various chooser dialogs, such as ask_save_file or confirm. (Oct 2023)
+* Scarpe doesn't have the focus() method for input focus on any of the relevant drawables. (Oct 2023)
 
 There are lots of others. Run an example under "legacy/not_checked" and it's extremely likely you'll find a problem.
