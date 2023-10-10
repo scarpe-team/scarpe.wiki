@@ -35,7 +35,7 @@ This codebase is referred to as "Red Shoes."
 
 Shoes4 has a similar overall architecture to Scarpe - it separates the Shoes API from the display implementation (in their case it's SWT.) While it doesn't look easy to just drop Scarpe's implementation into Shoes4, there's a *lot* we could learn from what properties and styles they allow where and so on.
 
-It would absolutely be worth a systematic attempt to get a list of what widgets and methods can be called where by reading Shoes4's [Shoes-Core](https://github.com/shoes/shoes4/tree/main/shoes-core).
+It would absolutely be worth a systematic attempt to get a list of what drawables and methods can be called where by reading Shoes4's [Shoes-Core](https://github.com/shoes/shoes4/tree/main/shoes-core).
 
 While reading any of the Shoes implementations could get us some of that, Shoes-Core is interesting in how similar its basic idea is to what we're doing. I assume we could learn a lot.
 
