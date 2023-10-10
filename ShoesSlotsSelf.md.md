@@ -104,3 +104,11 @@ end
 This shows us that when we call para there, we're in a Twinsies object instance, of class Twinsies, and that inherits from Shoes::Widget, Shoes::Canvas, Shoes::Basic and more. But basically, it seems to be a Shoes slot (remember a Widget acts like a Flow for its contents), and the self is the slot object (Twinsies), not the Shoes::App.
 
 Which would imply that you *cannot* use your instance variables from your Shoes.app in widgets. They get their own instance variables and can't share them.
+
+## Slots and Children
+
+[What counts as a slot? Can only slots have children?](https://github.com/scarpe-team/scarpe/issues/314)
+
+## Slots and GTK+/Cairo
+
+It looks a lot like a "slot" -- which can include, but is not limited to, stacks and flows -- is mostly a GTK+/Cairo-level abstraction. As a result, a "slot" is mostly a coordinate system for child widgets. This is part of why having a "shape" makes sense. You often want a sub-coordinate-system for multiple art widgets together. It just also happens to be squashed together with [CSG](https://en.wikipedia.org/wiki/Constructive_solid_geometry) union shapes.
