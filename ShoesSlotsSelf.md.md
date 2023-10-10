@@ -34,7 +34,7 @@ Note: as of this writing in June 2023, Scarpe does *not* do this. Scarpe has sev
 
 You can find other types of objects. For instance, the object returned by "button" there inspects as "(Shoes::Types::Button)". And you need an object that knows which button it belongs to so it can be used to change button text, set up new click handlers and so on.
 
-Based on both Shoes-Core and Shoes3, I'll say: when a new slot object is created, it "pushes" itself onto a stack of slots. And then newly-created widgets can be added to the current "uppermost" slot, such as the stack you're currently creating.
+Based on both Shoes-Core and Shoes3, I'll say: when a new slot object is created, it "pushes" itself onto a stack of slots. And then newly-created drawables can be added to the current "uppermost" slot, such as the stack you're currently creating.
 
 ## Pushing Sounds Fragile
 
@@ -73,9 +73,9 @@ Because Shoes::App is so tied through the API, the various Shoes apps all seem t
 
 This makes some sense. Since Scarpe::App is a DSL and interface object, some of the heavy lifting is likely to be better done elsewhere.
 
-## Widgets
+## Drawables
 
-So if that's Shoes::App and various Shoes slots, how do Widgets work? A slot (e.g. a Shoes::Flow) inherites from Shoes::Widget. But you can also create a widget outside Shoes::App. How does that work?
+So if that's Shoes::App and various Shoes slots, how do Drawables work? A slot (e.g. a Shoes::Flow) inherits from Shoes::Drawable. But you can also create a drawable outside Shoes::App. How does that work?
 
 Here, let's try this in Shoes3:
 
@@ -101,9 +101,9 @@ Shoes.app do
 end
 ```
 
-This shows us that when we call para there, we're in a Twinsies object instance, of class Twinsies, and that inherits from Shoes::Widget, Shoes::Canvas, Shoes::Basic and more. But basically, it seems to be a Shoes slot (remember a Widget acts like a Flow for its contents), and the self is the slot object (Twinsies), not the Shoes::App.
+This shows us that when we call para there, we're in a Twinsies object instance, of class Twinsies, and that inherits from Shoes::Widget, Shoes::Canvas, Shoes::Basic and more. But basically, it seems to be a Shoes slot (remember a Shoes::Widget acts like a Flow for its contents), and the self is the slot object (Twinsies), not the Shoes::App.
 
-Which would imply that you *cannot* use your instance variables from your Shoes.app in widgets. They get their own instance variables and can't share them.
+Which would imply that you *cannot* use your instance variables from your Shoes.app in Shoes::Widgets. They get their own instance variables and can't share them.
 
 ## Slots and Children
 
@@ -111,4 +111,4 @@ Which would imply that you *cannot* use your instance variables from your Shoes.
 
 ## Slots and GTK+/Cairo
 
-It looks a lot like a "slot" -- which can include, but is not limited to, stacks and flows -- is mostly a GTK+/Cairo-level abstraction. As a result, a "slot" is mostly a coordinate system for child widgets. This is part of why having a "shape" makes sense. You often want a sub-coordinate-system for multiple art widgets together. It just also happens to be squashed together with [CSG](https://en.wikipedia.org/wiki/Constructive_solid_geometry) union shapes.
+It looks a lot like a "slot" -- which can include, but is not limited to, stacks and flows -- is mostly a GTK+/Cairo-level abstraction. As a result, a "slot" is mostly a coordinate system for child drawables. This is part of why having a "shape" makes sense. You often want a sub-coordinate-system for multiple art drawables together. It just also happens to be squashed together with [CSG](https://en.wikipedia.org/wiki/Constructive_solid_geometry) union shapes.
