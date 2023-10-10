@@ -10,15 +10,15 @@ Shoes Raisins (2.0) and before used an odd-for-Ruby binding rule for methods, an
 
 Scarpe uses a binding like Shoes 3.1+, but also doesn't load multiple Shoes apps into the same process.
 
-## Widgets
+## Drawables
 
-The methods for making buttons and other widgets are slot methods. That means widgets can only be created in slots. It also means that masks, shapes and images all act as slots. That's interesting because I can't tell if Slot is even a class or module or anything in Red Shoes. Mostly it seems to be a concept in the docs.
+The methods for making buttons and other drawables are slot methods. That means drawables can only be created in slots (more or less). It also means that masks, shapes and images all act as slots. That's interesting because I can't tell if Slot is even a class or module or anything in Red Shoes. Mostly it seems to be a concept in the docs.
 
-### Widget Styles
+### Drawable Styles
 
-A widget has a list of styles. For instance, the "para" widget has "stroke" and "underline" as styles. Styles can be passed as keyword params to their constructors, and in a few specific cases (e.g. passing top and left to rect) can instead be passed as positional parameters.
+A drawable has a list of styles. For instance, the "para" drawable has "stroke" and "underline" as styles. Styles can be passed as keyword params to their constructors, and in a few specific cases (e.g. passing top and left to rect) can instead be passed as positional parameters.
 
-Once the widget is created the styles can be changed with the "style" method and (usually) by calling the same style's name as a setter method:
+Once the drawable is created the styles can be changed with the "style" method and (usually) by calling the same style's name as a setter method:
 
 ```
     @text = para "Whorple"
@@ -26,8 +26,8 @@ Once the widget is created the styles can be changed with the "style" method and
     @text.style(underline: "single")
 ```
 
-### Widget Properties
+### Drawable Properties
 
-It's hard to be certain, but I *think* all data on Shoes widgets are "styles" in the sense above. For instance, the text on a button or in an edit_line is a "text" style, which can be passed positionally but also set later using a style setter (NOTE: test style= later?)
+It's hard to be certain, but I *think* all data on Shoes drawables are "styles" in the sense above. For instance, the text on a button or in an edit_line is a "text" style, which can be passed positionally but also set later using a style setter (NOTE: test style= later?)
 
 The manual is written such that "path" on an image for video might not be a style, but perhaps a different sort of attribute, but still settable in a similar way? Hard to be sure.
