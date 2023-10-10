@@ -124,7 +124,7 @@ Markup seems to have been dropped by the Shoes3 time, but skew seems to still ex
 
 Shoes seems to define a lot under Shoes::Types, which is a module originally just named "Shoes" and then the constant is immediately removed and it gets re-bound to Shoes::Types. But there's also a Shoes class... which seems to include the Shoes (which is also Shoes::Types) module, and inherit from Shoes::Canvas? It's a weird setup. It's all done in Ruby's C API, the same one used by native extensions.
 
-Flow seems to inherit from the Shoes app class. So do Stack, Mask and Widget.
+Flow seems to inherit from the Shoes app class. So do Stack, Mask and Shoes::Widget.
 
 Pretty much everything under Shoes.app is executed in the context of Shoes::App. So methods like "flow" and "stack" alter the slot data structures, but don't change self.
 
@@ -302,7 +302,7 @@ There's also a set of definitions that seem to be (only?) on Shoes::Canvas, simi
   f("._snapshot", snapshot, -1); \
 ```
 
-There are also styles available on various widgets. Here's some Shoes3 code implementing the various styles per-widget:
+There are also styles available on various drawables. Here's some Shoes3 code implementing the various styles per-drawable:
 
 ```ruby
   # complete list of styles
