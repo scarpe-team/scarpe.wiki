@@ -66,6 +66,7 @@ This includes older Shoes API research, things that are true in some Shoes imple
 
 * [Possible Libraries/Platforms](DisplayServiceLibraries.md)
 * For underlying libraries: [Layout and Vector APIs](LayoutAndVectorAPIs.md)
+* We probably need a [Display Server](DisplayServerNotes.md) eventually - some notes on why and what that would mean
 
 ## Other and Miscellaneous
 
