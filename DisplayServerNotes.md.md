@@ -4,6 +4,14 @@
 
 Right now, Scarpe is missing some pretty major Shoes features that are all relevant to having a display server...
 
+### APIs that Don't Match Webview Run
+
+Certain Shoes APIs create an effect that outlasts the app itself. If the app opens an alert() and then exits, the alert() is supposed to stay up. That's not really possible with our current API, but could be much easier with a persistent display server.
+
+We'd also like to be able to create multiple Shoes apps in a single process (multiple connections to the display server?). And we'd like to run code in the file that's after the Shoes.app loop.
+
+Similarly, Shoes has a bunch of APIs like confirm() where the called method doesn't return until the window closes. That will require a certain amount of separation between the Shoes app and the event loop. It could be done with Fibers, kind of like CatsCradle. But one way or another, it can't 100% match the flow of a local GTK+ app, Webview app, etc. It needs some kind of separation to handle flow control.
+
 ### Multiple Shoes Apps
 
 Shoes treats multiple windows as multiple apps. But it also shares a lot of state between them. Instance variables are per-app, but mostly Shoes seems to run all its apps in a single global server space. There are some down-sides to that, but also it lets Shoes keep a single shared error console (remember the error-viewer app that's built in?)
@@ -47,3 +55,5 @@ We'd want to identify specific Shoes apps somehow. We should look up old Shoes U
 We'd like the protocol to be as deterministic as possible. The same app starting up multiple times should send pretty much the same messages if possible.
 
 Maybe we build the protocol into Lacci? We'd need to figure out how this works for e.g. Wasm where there's not going to be a socket connecting them normally.
+
+I think we want the local Ruby code to execute in the context of a Shoes app process. That lets a lot of Shoes conventions like backticks to run an app work. In general, I think we want the declared dependencies (e.g. gems) of the Ruby-based Shoes app to happen where the Shoes app runs. And we can't have a display server just support every possible Ruby gem or load them all in.
