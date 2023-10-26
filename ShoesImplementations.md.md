@@ -9,10 +9,11 @@ See README for many of them.
 There's a fun old pattern of naming experimental Shoes versions by colour:
 
 * [Red Shoes](https://github.com/shoes/shoes) (Original Codebase)
-* [White Shoes](https://github.com/pjfitzgibbons/blue_shoes/tree/feature/white_shoes_gui) (RSpec test Suite)
+* [White Shoes](https://github.com/pjfitzgibbons/blue_shoes/commit/ce593a82e645ec4489ddbb44bf6b94cffe1502f9) - modularisation project from Blue Shoes to support various backend GUIs
 * [Blue Shoes](https://github.com/hacketyhack/blue_shoes) (Shoes on QT)
-* [Green Shoes](https://github.com/ashbb/green_shoes) (Pure Ruby Shoes using GTK/Cairo)
+* [Green Shoes](https://github.com/ashbb/green_shoes) (Pure Ruby Shoes using GTK2 and Cairo)
 * [Orange Shoes](https://github.com/ashbb/orange_shoes) (Apps “Compile” to HTML5 Canvas JS)
+* [Purple Shoes](https://rubygems.org/gems/purple_shoes) (SWT-based Shoes)
 * Brown Shoes -- apparently this was the basis of Shoes4? So my guess is Shoes-on-swt
 * [Black Shoes](https://github.com/wasnotrice/shoes-black) - Shoes in CoffeeScript and the browser
 
