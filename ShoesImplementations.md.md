@@ -19,7 +19,7 @@ There's a fun old pattern of naming experimental Shoes versions by colour:
 
 There's a Shoes-based presentation library:
 
-* [Shoes-Presentation](https://github.com/PragTob/shoes_presentation)
+* [Wingtips](https://github.com/PragTob/wingtips) by PragTob, here's an [example Shoes presentation](https://github.com/PragTob/shoes_presentation)
 
 And various other Shoes implementations over time:
 
@@ -28,9 +28,9 @@ And various other Shoes implementations over time:
 
 ## Older Versions
 
-You'll occasionally see references to Raisins (Shoes 2.0), Policeman (3.1) and Federales (3.2). These are a roughly-continuous codebase from when _why started, and before the codebase change of Shoes4.
+You'll occasionally see references to Raisins (Shoes 2.0), Policeman (3.1) and Federales (3.2). These are a roughly-continuous codebase from when _why started, and separate from the codebase change of Shoes4.
 
-This codebase is referred to as "Red Shoes."
+The Raisins/Policeman/Federales codebase is sometimes referred to as "Red Shoes."
 
 ## Shoes4 and Shoes-Core
 
