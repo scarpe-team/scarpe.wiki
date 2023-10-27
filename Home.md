@@ -49,6 +49,14 @@ Why Shoes? Why Scarpe? Why _why?
 * [Scarpe Philosophy](ScarpePhilosophy.md)
 * [What's Useful to Work On?](ScarpeRoadmap.md)
 
+## Testing in Scarpe
+
+Scarpe-Webview had an older evented testing library. People couldn't use it. It didn't work well. It wasn't very stable. It's gone now.
+
+Local Scarpe-Webview has CatsCradle, a testing method based on using Fibers, so we get what *looks* like linear control flow, but actually it constantly stops to run the Webview event loop so that it can dispatch Javascript. This is much easier to use.
+
+We're working on Shoes-Spec, a testing API suitable for any display service. But Shoes-Spec in local Scarpe-Webview needs to use CatsCradle, basically, since Shoes-Spec test code looks linear, but some of the things it needs to do requires running Javascript, which requires deferring to the Webview event loop.
+
 ## Working on Scarpe
 
 * [Using YARD for Documentation](YARDDocs.md)
