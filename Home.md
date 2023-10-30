@@ -77,6 +77,12 @@ This includes older Shoes API research, things that are true in some Shoes imple
 * For underlying libraries: [Layout and Vector APIs](LayoutAndVectorAPIs.md)
 * We probably need a [Display Server](DisplayServerNotes.md) eventually - some notes on why and what that would mean
 
+## Major "Not Yet" Features
+
+Some features are going to require a ton of infrastructure and build-up. We're not supporting them yet, and probably won't for some time. Here's where we can dump design notes, research, early work toward them, etc. as we build in that direction.
+
+* [Packaging](Packaging.md) - including for multiple platforms
+
 ## Other and Miscellaneous
 
 * [Hack Days July 2023](HackDaysJuly2023)
