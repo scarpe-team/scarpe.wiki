@@ -6,6 +6,8 @@ A Shoes-Spec test case consists of a single Shoes application and a chunk of tes
 
 This is early days for Shoes-Spec. But we have a solid basic implementation of a very limited testing framework, and testing DSL, for both Scarpe-Webview and Scarpe-Wasm. The intention is to expand outward from there in many different directions.
 
+Shoes-Spec is both a test suite and a [testing DSL](ShoesSpecDSL.md) for writing tests for Shoes applications.
+
 ## Where's the Code?
 
 You can find the [Shoes-Spec code on GitHub in scarpe-team/shoes-spec](https://github.com/scarpe-team/shoes-spec/). You'll need to clone the repository and possibly change various Gemfiles to make sure you're testing the correct Scarpe, Lacci and Scarpe-Components implementations.
