@@ -72,6 +72,7 @@ This includes older Shoes API research, things that are true in some Shoes imple
 * [Shoes, Slots and Self](ShoesSlotsSelf.md)
 * [Shoes API Research](ShoesAPIResearch.md)
 * Shoes Classic contained [Bloopsaphone](BloopsaphoneAndSound.md) and various other not-visual-UX APIs
+* [Shoes Para and Text](ShoesParaAndText.md)
 
 ## Display Service Notes
 
