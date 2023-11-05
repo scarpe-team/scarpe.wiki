@@ -20,4 +20,6 @@ And here's a screenshot of it:
 
 What does this tell us? Several things.
 
-First off, calling .text() is gonna give us just the strings -- any em(), strong() etc seems to get dropped. We can pass a list of params and it works fine (also an array like "para(['ArrayYo'])" it turns out.)
+First off, calling .text() is gonna give us just the strings -- any em(), strong() etc seems to get dropped. We can pass a list of params and it works fine. Also an array like "para(['ArrayYo'])" it turns out, though we didn't show that here. But actually Shoes seems to call flatten or similar, so array-of-array is also fine.
+
+So text isn't like a normal property or style -- it needs to keep track of structure for em/strong/etc, but doesn't show that when called.
