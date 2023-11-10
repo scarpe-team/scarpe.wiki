@@ -6,6 +6,10 @@ Scarpe is a reimplementation of [Shoes](http://shoesrb.com/) using Webview and a
 * [Shoes Implementations](ShoesImplementations.md)
 * [Web Archaeology](WebArchaeology.md) - various online sources of Shoes-related information
 
+## Getting Started
+
+* Nick Schwaderer [gave a great introduction to Shoes and Scarpe](https://brightonruby.com/2023/scarpe-diem-nick-schwaderer/) at Brighton Ruby 2023
+
 ## Contributing
 
 "Where do I start? What's a good first issue?" Glad you asked!
