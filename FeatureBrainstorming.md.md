@@ -2,3 +2,7 @@ Some features are going to require a ton of infrastructure and build-up. We're n
 
 * [Packaging](Packaging.md) - including for multiple platforms
 * [Splash App](SplashApp.md) - just like Old Fashioned Shoes
+* [HTML Parsing](HTMLParsing.md) - HTML parsing with hpricot used to be built in
+* SQLite3 used to be built in
+* ftsearch
+* [chipmunk](https://rubygems.org/gems/chipmunk) - [see notes](https://github.com/ashbb/shoes_hack_note/blob/master/md/hack029.md). A 2D physics engine ([video](https://www.youtube.com/watch?v=6stHi1u-pRg))
