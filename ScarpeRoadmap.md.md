@@ -6,6 +6,8 @@ What would be good for Scarpe? What would count as an interesting and useful par
 
 (Many things we can do will help in more than one category.)
 
+We also keep a list of [possible brainstorming features for later](FeatureBrainstorming.md) including old Shoes functionality we don't have yet or stuff old Shoes never did but we might want to.
+
 ## Approachability
 
 We would like new people to be able to learn and use Scarpe. Here are some things that make that more likely:
