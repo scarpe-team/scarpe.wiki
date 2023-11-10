@@ -22,7 +22,11 @@ Some eternal good first issues:
 
 Eventually you can get into all kinds of interesting things. [Make progress](https://github.com/scarpe-team/scarpe/issues/166) on getting [Hackety-Hack](https://github.com/hacketyhack/hacketyhack) running? Write a [new display service](DisplayServiceLibraries.md)? Get a new platform working? [Make progress in a major direction?](ScarpeRoadmap.md) Up to you.
 
-## Scarpe, Lacci and Scarpe-Components
+## Major Pieces of Scarpe
+
+[Video walkthrough of the Scarpe code, Sept 2023](https://drive.google.com/file/d/1eCVroUYroenhH1qrDILezarlzqffziom/view?pli=1)
+
+There are lots of [pieces of Scarpe](ScarpeDesign.md), including Scarpe, Lacci and Scarpe-Components. What are those?
 
 Scarpe is a project to reimplement Shoes, and also a Webview-based display service. Lacci is the name of the display-independent Shoes DSL that was created as part of all this. There's also Scarpe-Wasm, a Webassembly-based display service that relies on Lacci, but not on Scarpe-the-Webview-display-service. Frankly, we need a better name for Scarpe overall, or else for the Webview display service.
 
@@ -31,22 +35,6 @@ There are a lot of common, reusable components in Scarpe. For instance, there's 
 "Scarpe" means "shoes" in Italian, while "lacci" means "laces" or "shoelaces." "Scarpe-Components" is ancient Etruscan for "spiders" (no, not really.)
 
 While most Scarpe-Components are fairly small and straightforward, [Calzini](Calzini.md) is a complex HTML renderer with more interesting pluggability.
-
-## Scarpe Design Notes
-
-[Video walkthrough of the Scarpe code, Sept 2023](https://drive.google.com/file/d/1eCVroUYroenhH1qrDILezarlzqffziom/view?pli=1)
-
-* [Display Service Separation](DisplayServiceSeparation.md)
-* [Shoes and Display Events](ScarpeEvents.md) - includes some sync/async discussion
-* [Event Loops](EventLoops.md)
-* [Timeouts and handlers](TimeoutsAndHandlers) - the restrictions of a cooperative evented approach
-* [Calzini Components and Updates](CalziniDesign.md)
-
-* [Scarpe/Shoes Incompatibilities](ScarpeIncompatibilities.md)
-* [Shoes Implementations](ShoesImplementations.md)
-* [Web Archaeology](WebArchaeology.md) - various online sources of Shoes-related information
-
-* [Older video walkthrough, June 2023](https://drive.google.com/file/d/1RQ4pnGF7Q39SX1fDdcPpuwExv2eDWXbd/view?pli=1)
 
 ## Philosophy
 
