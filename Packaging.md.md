@@ -14,6 +14,10 @@ However, traveling_ruby doesn't support Windows native gems, and native gems are
 
 Testing this stuff is going to be very hard. We'll need to test with a (probably virtual) machine of the appropriate type that doesn't have Scarpe installed and simulate the Ruby-and-Scarpe installation, run the Shoes-Spec tests, etc. Going to be a fair bit of effort.
 
+## Old Shoes
+
+There's an [old Shoes walkthrough](https://github.com/shoes/shoes-deprecated/wiki/A-Developer%27s-Tour-Through-Shoes) that talks more about how Shoes3 did this stuff.
+
 ## Workarounds
 
 Compatibility and packaging are hard. One great thing about [Scarpe-Wasm](https://github.com/scarpe-team/scarpe-wasm) is that it's cross-platform by nature. But it's also much harder to use it for the kind of "duct tape" debugging and UI apps that Scarpe is so good at, since it can't easily run a command-line program on your local computer.
