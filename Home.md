@@ -7,6 +7,8 @@ Scarpe is a reimplementation of [Shoes](http://shoesrb.com/) using Webview and a
 <img width="225" alt="Nick at Brighton 2023" src="https://github.com/scarpe-team/scarpe/assets/82408/052d1eb6-5079-4a74-834e-e4af99fde444">
 
 * Nick Schwaderer [gave a great introduction to Shoes and Scarpe](https://brightonruby.com/2023/scarpe-diem-nick-schwaderer/) at Brighton Ruby 2023
+* There's a great starter [Shoes Manual](https://github.com/scarpe-team/scarpe/blob/main/docs/static/manual.md) in the Scarpe Git repo
+* _why wrote a great book about Shoes called [Nobody Knows Shoes](https://github.com/whymirror/why-archive/blob/master/shoes/nobody-knows-shoes.pdf)
 
 ## Contributing
 
