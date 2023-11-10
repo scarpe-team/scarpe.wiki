@@ -25,19 +25,9 @@ Some eternal good first issues:
 
 Eventually you can get into all kinds of interesting things. [Make progress](https://github.com/scarpe-team/scarpe/issues/166) on getting [Hackety-Hack](https://github.com/hacketyhack/hacketyhack) running? Write a [new display service](DisplayServiceLibraries.md)? Get a new platform working? [Make progress in a major direction?](ScarpeRoadmap.md) Up to you.
 
-## Major Pieces of Scarpe
+## Scarpe Architecture
 
-[Video walkthrough of the Scarpe code, Sept 2023](https://drive.google.com/file/d/1eCVroUYroenhH1qrDILezarlzqffziom/view?pli=1)
-
-There are lots of [pieces of Scarpe](ScarpeDesign.md), including Scarpe, Lacci and Scarpe-Components. What are those?
-
-Scarpe is a project to reimplement Shoes, and also a Webview-based display service. Lacci is the name of the display-independent Shoes DSL that was created as part of all this. There's also Scarpe-Wasm, a Webassembly-based display service that relies on Lacci, but not on Scarpe-the-Webview-display-service. Frankly, we need a better name for Scarpe overall, or else for the Webview display service.
-
-There are a lot of common, reusable components in Scarpe. For instance, there's no reason another display service couldn't use the same modular logger as in Scarpe-Webview, or the same simple printout logger from Scarpe-Wasm. Scarpe-Webview and Scarpe-Wasm share a lot of common pieces, such as the Ruby-based HTML-rendering DSL and the YAML-based segmented file format. These common reusable components are included in Scarpe-Components. That way a display service can include Scarpe-Components, choose which pieces to use and require the appropriate gems to make them work. Lacci and Scarpe-Components are kept intentionally very low in dependencies so that a display service can use just a few pieces from them without depending on gems with native extensions or library dependencies like Nokogiri or Bloops.
-
-"Scarpe" means "shoes" in Italian, while "lacci" means "laces" or "shoelaces." "Scarpe-Components" is ancient Etruscan for "spiders" (no, not really.)
-
-While most Scarpe-Components are fairly small and straightforward, [Calzini](Calzini.md) is a complex HTML renderer with more interesting pluggability.
+* [Scarpe Architecture](ScarpeArchitecture.md)
 
 ## Philosophy
 
@@ -46,44 +36,12 @@ Why Shoes? Why Scarpe? Why _why?
 * [Scarpe Philosophy](ScarpePhilosophy.md)
 * [What's Useful to Work On?](ScarpeRoadmap.md)
 
-## Testing in Scarpe
-
-Local Scarpe-Webview has CatsCradle, a testing method based on using Fibers, so we get what *looks* like linear control flow, but actually it constantly stops to run the Webview event loop so that it can dispatch Javascript. This is much easier to use. It's also the basis of the Webview implementation of Shoes-Spec.
-
-Scarpe-Wasm also has a local test implementation, but it's mostly testing the packaging code, not so much the actual GUI-app functionality.
-
-We're working on [Shoes-Spec](ShoesSpec.md), a testing API suitable for any display service. It currently runs just a few tests in both Scarpe-Webview and Scarpe-Wasm.
-
-Scarpe-Webview had an older evented testing library. People couldn't use it. It didn't work well. It wasn't very stable. It's gone now.
-
 ## Working on Scarpe
 
 * [Using YARD for Documentation](YARDDocs.md)
+* [Testing in Scarpe](TestingInScarpe.md)
 * [Building Multi-Part Scarpe Apps](SegmentedApps.md)
-
-## Shoes API (not necessarily Scarpe)
-
-This includes older Shoes API research, things that are true in some Shoes implementations but not others, and of course also things that are broadly true including in Scarpe.
-
-* [The Shoes API](ShoesAPI.md) as we understand it
-* [Shoes, Slots and Self](ShoesSlotsSelf.md)
-* [Shoes API Research](ShoesAPIResearch.md)
-* Shoes Classic contained [Bloopsaphone](BloopsaphoneAndSound.md) and various other not-visual-UX APIs
-* [Shoes Para and Text](ShoesParaAndText.md)
-
-* A [video about how to read Shoes3 code](https://codefol.io/posts/A-Deep-Walk-Through-Shoes3-Code-Reading/)
-
-## Display Service Notes
-
-* [Possible Libraries/Platforms](DisplayServiceLibraries.md)
-* For underlying libraries: [Layout and Vector APIs](LayoutAndVectorAPIs.md)
-* We probably need a [Display Server](DisplayServerNotes.md) eventually - some notes on why and what that would mean
-
-## Major "Not Yet" Features
-
-Some features are going to require a ton of infrastructure and build-up. We're not supporting them yet, and probably won't for some time. Here's where we can dump design notes, research, early work toward them, etc. as we build in that direction.
-
-* [Packaging](Packaging.md) - including for multiple platforms
+* [The Shoes API and Shoes Research](ShoesAPI.md)
 
 ## Other and Miscellaneous
 
