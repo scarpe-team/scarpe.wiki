@@ -2,6 +2,11 @@
 
 What do we want to use for a display service?
 
+## Display Service Notes and Research
+
+* For underlying libraries: [Layout and Vector APIs](LayoutAndVectorAPIs.md)
+* We probably need a [Display Server](DisplayServerNotes.md) eventually - some notes on why and what that would mean
+
 ## Local GUI Libraries
 
 There are a number of cross-platform libraries in existence. Some have Ruby bindings.
