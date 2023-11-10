@@ -18,6 +18,10 @@ Testing this stuff is going to be very hard. We'll need to test with a (probably
 
 Compatibility and packaging are hard. One great thing about [Scarpe-Wasm](https://github.com/scarpe-team/scarpe-wasm) is that it's cross-platform by nature. But it's also much harder to use it for the kind of "duct tape" debugging and UI apps that Scarpe is so good at, since it can't easily run a command-line program on your local computer.
 
+## binject
+
+Old Shoes included [binject as a dependency](https://github.com/shoes/shoes-deprecated/tree/develop/req).
+
 ## Older Notes and Design
 
 [Our original Scarpe issue for packaging](https://github.com/scarpe-team/scarpe/issues/20)
