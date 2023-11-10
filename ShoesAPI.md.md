@@ -11,3 +11,5 @@ This includes older Shoes API research, things that are true in some Shoes imple
 * [Shoes Para and Text](ShoesParaAndText.md)
 
 * A [video about how to read Shoes3 code](https://codefol.io/posts/A-Deep-Walk-Through-Shoes3-Code-Reading/)
+
+* An old [text walkthrough of the Shoes3 code](https://github.com/shoes/shoes-deprecated/wiki/A-Developer%27s-Tour-Through-Shoes)
