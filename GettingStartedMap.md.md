@@ -9,10 +9,11 @@ Let's talk about the steps of your journey -- what they should be, and what they
 ## Install Scarpe: Your OS
 
 First, about your operating system...
-(READY) MacOS! MacOS is very friendly to Ruby development and it's the primary OS of most Scarpe developers.
-(MAYBE) Linux! We have a couple of Linux developers and Ruby works very well on Linux, but it's not Scarpe's primary platform.
-(FAR AWAY) Windows - the basic libraries we use, like Webview, work on Windows. But right now nobody is actively working on Windows.
-(FAR AWAY) Anything else - we talk about other platforms, but we don't have a roadmap for anything else yet.
+
+* (READY) MacOS! MacOS is very friendly to Ruby development and it's the primary OS of most Scarpe developers.
+* (MAYBE) Linux! We have a couple of Linux developers and Ruby works very well on Linux, but it's not Scarpe's primary platform.
+* (FAR AWAY) Windows - the basic libraries we use, like Webview, work on Windows. But right now nobody is actively working on Windows.
+* (FAR AWAY) Anything else - we talk about other platforms, but we don't have a roadmap for anything else yet.
 
 So right this second, you should be using Mac or Linux, or be prepared to do a bunch of work for yourself to make Windows happen. Realistically, a Windows port will be hard and require significant expertise or you'll need to use [Scarpe-Wasm](https://github.com/scarpe-team/scarpe-wasm) for OS independence, not Webview. Eventually we'll have constant multiplatform testing but we're not there yet.
 
@@ -21,10 +22,11 @@ So right this second, you should be using Mac or Linux, or be prepared to do a b
 Eventually Scarpe will ship with prepackaged Ruby and gems. Right now, you'll have to install it.
 
 How comfortable are you with installing Ruby for yourself?
-(READY) Very comfortable. I already use a Ruby version manager and I install gems daily, without trouble. I know Bundler pretty well.
-(MAYBE) I can write some Ruby and I might have a version manager installed. I don't work with Bundler much and it kinda scares me.
-(MAYBE) I can write Ruby and install gems. I don't mind my gems being a little outdated, but I need them to be on Rubygems already.
-(FAR AWAY) I want to write Shoes, but I want my Ruby and libraries prepackaged. Everything should just work.
+
+* (READY) Very comfortable. I already use a Ruby version manager and I install gems daily, without trouble. I know Bundler pretty well.
+* (MAYBE) I can write some Ruby and I might have a version manager installed. I don't work with Bundler much and it kinda scares me.
+* (MAYBE) I can write Ruby and install gems. I don't mind my gems being a little outdated, but I need them to be on Rubygems already.
+* (FAR AWAY) I want to write Shoes, but I want my Ruby and libraries prepackaged. Everything should just work.
 
 Right now the Scarpe developers are very hands-on, using latest versions of nearly everything. We need to regularly make fixes and improvements to most Scarpe-related gems. It requires some expertise when it comes to Ruby, Rubygems and Bundler. Things are improving, but the published gem versions tend to lag behind the GitHub source code. We're not at a convenient prepackaged point... yet.
 
@@ -46,5 +48,5 @@ It can be hard to show off your Ruby apps to people who aren't Ruby programmers.
 
 Old Shoes used to support packaging your application. You could bundle up your app with Shoes and distribute it.
 
-(READY) For Ruby programmers, have them install Shoes like you did and run your app.
-(FAR AWAY) Eventually you'll be able to package your app with Scarpe, just like you did with old Shoes, into archives for all supported OSes.
+* (READY) For Ruby programmers, have them install Shoes like you did and run your app.
+* (FAR AWAY) Eventually you'll be able to package your app with Scarpe, just like you did with old Shoes, into archives for all supported OSes.
