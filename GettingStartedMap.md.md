@@ -6,7 +6,7 @@ Scarpe is still a pretty young project. I'll mark things that work right now and
 
 Let's talk about the steps of your journey -- what they should be, and what they are right now.
 
-## Install Scarpe: Your OS
+## Install Scarpe: Your OS
 
 First, about your operating system...
 (READY) MacOS! MacOS is very friendly to Ruby development and it's the primary OS of most Scarpe developers.
