@@ -2,6 +2,7 @@ Some features are going to require a ton of infrastructure and build-up. We're n
 
 * [Packaging](Packaging.md) - including for multiple platforms
 * [Splash App](SplashApp.md) - just like Old Fashioned Shoes
+* [Shape and Mask Support](ShapesAndMasks.md) - this is challenging in many display services
 * [HTML Parsing](HTMLParsing.md) - HTML parsing with hpricot used to be built in
 * SQLite3 used to be built in
 * ftsearch
