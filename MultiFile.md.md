@@ -1,0 +1,1 @@
+We'd love to be able to have a "Shoes app in a directory" where we knew how to run it, but it could find its various files. In Scarpe-Webview this means an asset server to serve those other files. In Scarpe-Wasm it means packaging the various files together into the packed Wasm file.
