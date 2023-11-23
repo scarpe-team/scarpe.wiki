@@ -1,6 +1,7 @@
 Some old-Shoes features are going to require a ton of infrastructure and build-up. We're not supporting them yet, and probably won't for some time. Here's where we can dump design notes, research, early work toward them, etc. as we build in that direction.
 
-* [Packaging](Packaging.md) - including for multiple platforms
+* [Packaging](Packaging.md) apps to run with their own Ruby and gems - including for multiple platforms
+* [Multi-File Apps](MultiFile.md) - we'd like to be able to include local images and fonts, multiple source files, etc.
 * [Splash App](SplashApp.md) - just like Old Fashioned Shoes
 * [Shape and Mask Support](ShapesAndMasks.md) - this is challenging in many display services
 * [Images as Slots](ImagesAsSlots.md) - old Shoes let you use an image like a flow or stack and put in a bunch of drawables
