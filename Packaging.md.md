@@ -1,4 +1,6 @@
-# Packaging Scarpe Apps
+# Packaging Scarpe Apps to Run with Vendored Ruby
+
+One meaning of the word "packaging" is to include the Ruby interpreter and gems that Shoes is going to use into a single file that you can copy around, run in place or install. Basically, to let Shoes be used on a machine with no Ruby in place, or to use it where there's Ruby but not necessarily the right version or the right gems for your app.
 
 Packaging is going to be enormous. It was very hard for Shoes. It's going to be hard for us. It's also going to have massive overlap with multi-platform issues.
 
