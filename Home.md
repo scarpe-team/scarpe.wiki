@@ -10,6 +10,7 @@ Scarpe is a reimplementation of [Shoes](http://shoesrb.com/) using Webview and a
 * There's a great starter [Shoes Manual](https://github.com/scarpe-team/scarpe/blob/main/docs/static/manual.md) in the Scarpe Git repo
 * _why wrote a great book about Shoes called [Nobody Knows Shoes](https://github.com/whymirror/why-archive/blob/master/shoes/nobody-knows-shoes.pdf) (you'll need to download it and read it locally, GitHub won't display it)
 * There are [Shoes and Scarpe API Docs](https://scarpe-team.github.io/scarpe/) generated from the Scarpe Git repo. The [Shoes module](https://scarpe-team.github.io/scarpe/Shoes.html) is a good place to start looking around.
+* A [September video walkthrough](https://drive.google.com/file/d/1eCVroUYroenhH1qrDILezarlzqffziom/view?pli=1) of the Scarpe code
 
 Scarpe can do many things old Shoes did, and some that it never could. But if you're just getting started, what works and what doesn't? [Check the Getting-Started Map](GettingStartedMap.md).
 
