@@ -1,4 +1,4 @@
-# Scarpitecture
+# Scarpitecture and Design
 
 [Video walkthrough of the Scarpe code, Sept 2023](https://drive.google.com/file/d/1eCVroUYroenhH1qrDILezarlzqffziom/view?pli=1)
 
@@ -11,3 +11,7 @@ There are a lot of common, reusable components in Scarpe. For instance, there's 
 "Scarpe" means "shoes" in Italian, while "lacci" means "laces" or "shoelaces." "Scarpe-Components" is ancient Etruscan for "spiders" (no, not really.)
 
 While most Scarpe-Components are fairly small and straightforward, [Calzini](Calzini.md) is a complex HTML renderer with more interesting pluggability.
+
+## Scarpe Design
+
+There's a [big page of Scarpe design links](ScarpeDesign.md)
