@@ -4,6 +4,19 @@ One meaning of the word "packaging" is to include the Ruby interpreter and gems 
 
 Packaging is going to be enormous. It was very hard for Shoes. It's going to be hard for us. It's also going to have massive overlap with multi-platform issues.
 
+## Multi-File Apps
+
+A Shoes app will have one or more Shoes source files. It may also have assets like videos, images, etc. It may have metadata like a Gemfile, a .ruby-version file and so on. Normally a Shoes application can be one of several things:
+
+* A simple single-file single-segment Shoes app, normally called something like my-app.rb.
+* A segmented Shoes app with an app, frontmatter and more segments (internal files) all contained in a single file. It may be called my-app.scas.
+* A Shoes app in a directory, with some specific Ruby file as the launcher. This has a directory name (no extension) and a launcher name (.rb).
+* A Shoes .shy file, called something like my-app.shy. Internally it is a .tar.gz archive with frontmatter tacked on the front and is created from a Shoes app in a directory. It may have Ruby and gems packaged inside, or may assume it will run with system-installed Ruby and Shoes.
+
+Some other packaging methods:
+
+* A .sspec file, which is a segmented app with a packaged test. It assumes it will start the app, run the test and then exit with a test report.
+
 ## Packaging Ruby on Multiple Platforms
 
 Ruby is already hard to package. We don't want to require a full software-dev-style Ruby install on every machine that can run Scarpe. So we'll want something like [Traveling Ruby](https://github.com/phusion/traveling-ruby) to install a packaged end-user Ruby instead. It could be [some other way of packaging Ruby executables](https://www.ruby-toolbox.com/categories/packaging_to_executables) but that field is pretty dead as I write this (Oct 2023).
