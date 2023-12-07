@@ -16,3 +16,9 @@ Various design notes from various stages of building Scarpe.
 
 * [Video walkthrough of the Scarpe code, Sept 2023](https://drive.google.com/file/d/1eCVroUYroenhH1qrDILezarlzqffziom/view?pli=1)
 * [Older video walkthrough, June 2023](https://drive.google.com/file/d/1RQ4pnGF7Q39SX1fDdcPpuwExv2eDWXbd/view?pli=1)
+
+## Feature Brainstorming
+
+For features that aren't yet implemented, or design from before they were.
+
+* [Feature Brainstorming](FeatureBrainstorming.md)
