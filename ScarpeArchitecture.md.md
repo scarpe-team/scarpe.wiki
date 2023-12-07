@@ -15,3 +15,7 @@ While most Scarpe-Components are fairly small and straightforward, [Calzini](Cal
 ## Scarpe Design
 
 There's a [big page of Scarpe design links](ScarpeDesign.md)
+
+There's also various [feature brainstorming](FeatureBrainstorming.md), which are sort of design pages before they're implemented.
+
+A lot of our design is related to [Shoes3 archaeology](ShoesAPI.md).
