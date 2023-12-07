@@ -43,7 +43,7 @@ Why Shoes? Why Scarpe? Why _why?
 
 * [Using YARD for Documentation](YARDDocs.md)
 * [Testing in Scarpe](TestingInScarpe.md)
-* [Building Multi-Part Scarpe Apps](SegmentedApps.md)
+* [Building Multi-Part (Segmented) Scarpe App Files](SegmentedApps.md)
 * [The Shoes API and Shoes Research](ShoesAPI.md)
 
 ## Other and Miscellaneous
