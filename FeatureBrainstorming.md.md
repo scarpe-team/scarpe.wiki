@@ -5,6 +5,7 @@ Some old-Shoes features are going to require a ton of infrastructure and build-u
 * [Splash App](SplashApp.md) - just like Old Fashioned Shoes
 * [Shape and Mask Support](ShapesAndMasks.md) - this is challenging in many display services
 * [Images as Slots](ImagesAsSlots.md) - old Shoes let you use an image like a flow or stack and put in a bunch of drawables
+* [Display Server](DisplayServer.md) - we want to support a persistent Shoes display server, shared across multiple apps and app runs
 * [HTML Parsing](HTMLParsing.md) - HTML parsing with hpricot used to be built in
 * SQLite3 used to be built in
 * ftsearch
