@@ -4,5 +4,5 @@ We would like to support multiple apps and multiple windows per app. We would li
 
 All of this argues for an application server with a more independent existence, which can open Webview windows and clean them up as child processes (or switch away from Webview completely, eventually.)
 
-[Old GitHub issue: Multiple Shoes Apps per Process](https://github.com/scarpe-team/scarpe/issues/349)
-[Old GitHub issue: Display Server](https://github.com/scarpe-team/scarpe/issues/412)
+* [Old GitHub issue: Multiple Shoes Apps per Process](https://github.com/scarpe-team/scarpe/issues/349)
+* [Old GitHub issue: Display Server](https://github.com/scarpe-team/scarpe/issues/412)
