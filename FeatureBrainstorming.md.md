@@ -19,6 +19,8 @@ Shoes3 had a bunch of drawables we don't support. A lot seem to have been added 
 * SVG drawable - was this even a good idea?
 * Graph/plot drawable
 
+* [Dynamic default values](DynamicDrawableDefaults.md) - there are some oddities in when Shoes3 would update visually based on defaults
+
 ## Bigger Persistent Apps
 
 Old Shoes3 used to have a shared error console across multiple apps. You could use Shoes URLs to switch a window between Shoes apps. You could open multiple app windows from different Shoes apps and they could generally see each other and interact.
