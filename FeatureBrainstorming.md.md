@@ -20,6 +20,7 @@ Shoes3 had a bunch of drawables we don't support. A lot seem to have been added 
 * Graph/plot drawable
 * [Dynamic default values](DynamicDrawableDefaults.md) - there are some oddities in when Shoes3 would update visually based on defaults
 * [Default values per-drawable for specific slots](DynamicDefaultsPerDrawablePerSlot.md) - it looks like Shoes3 used to allow pretty intricate default values; do we want the same?
+* [Shoes3 had a lot of styles on a lot of drawables](OldShoes3Styles.md) - we support some of them, but not all
 
 ## Bigger Persistent Apps
 
