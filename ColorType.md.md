@@ -15,13 +15,13 @@ alpha
 
 black?
 white?
-dark?
-light?
+dark? # is R+G+B less than 0x55 times 3?
+light? # is R+G+B more than 0xAA times 3?
 opaque?
 transparent?
 
 inspect
-invert
+invert # set each color channel to 255 minus its current value
 to_s
 to_pattern
 ```
