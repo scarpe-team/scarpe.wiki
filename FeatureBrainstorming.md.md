@@ -27,6 +27,7 @@ Shoes3 had a bunch of drawables we don't support. A lot seem to have been added 
 Old Shoes3 used to have a shared error console across multiple apps. You could use Shoes URLs to switch a window between Shoes apps. You could open multiple app windows from different Shoes apps and they could generally see each other and interact.
 
 * [Display Server](DisplayServer.md) - we want to support a persistent Shoes display server, shared across multiple apps and app runs
+* [Get Hackety-Hack Working](HacketyTrack.md) - this is a huge audacious goal, frankly. We're far away.
 
 ## Extra Built-In Features
 
