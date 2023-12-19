@@ -8,6 +8,10 @@ A lot of these are based on Shoes3, but not all of them.
 * [Multi-File Apps](MultiFile.md) - we'd like to be able to include local images and fonts, multiple source files, etc.
 * [Splash App](SplashApp.md) - Shoes3 showed a little interface window to run apps, package apps, etc.
 
+## New Scarpe-Specific Features
+
+* [Scarpe-Party](ScarpeParty.md) - the ability to run Scarpe apps from a remote app registry
+
 ## Drawables and Styles
 
 Shoes3 had a bunch of drawables we don't support. A lot seem to have been added well after the "Nobody Knows Shoes" days.
