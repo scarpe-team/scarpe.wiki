@@ -15,6 +15,7 @@ Shoes3 had a bunch of drawables we don't support. A lot seem to have been added 
 * [Shape and Mask Support](ShapesAndMasks.md) - this is challenging, especially for Webview
 * [Images as Slots](ImagesAsSlots.md) - old Shoes let you use an image like a flow or stack and put in a bunch of drawables
 * [Backgrounds, Borders, Fills, Patterns](BordersAndFills.md) - old Shoes had a fun "pattern" type that we only partly support
+* [Free-Standing Alerts](FreeStandingAlerts.md) - old Shoes let you start an alert outside any Shoes.app block, or when none even exist
 * Menubar drawable to support OS menubars
 * SVG drawable - was this even a good idea?
 * Graph/plot drawable
