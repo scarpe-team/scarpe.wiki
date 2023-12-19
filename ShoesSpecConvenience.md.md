@@ -10,7 +10,7 @@ It would be nice to have a known-in-Shoes-Spec set of HTML APIs locked behind an
 
 At a minimum, a spec could give its "ideal" result, whether that's pass, fail or skip and with a minimum or maximum number of assertions completed. But also it should be easy to compare current results to the expected results for a display service, probably *without* making the spec include a frontmatter entry for every display service. Those would be ugly to keep up to date, especially as display-service versions change. We do *not* want to have to update the sspec files to switch which version of Scarpe we're testing against. Ew.
 
-## APIs
+## APIs
 
 We should have a "run this code on the Shoes::App" API call. Including action buttons and then triggering them -- when you're not actually testing button-click, anyway -- is pretty silly.
 
