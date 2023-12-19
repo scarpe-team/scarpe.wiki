@@ -28,9 +28,10 @@ Some eternal good first issues:
 
 Eventually you can get into all kinds of interesting things. [Make progress](https://github.com/scarpe-team/scarpe/issues/166) on getting [Hackety-Hack](https://github.com/hacketyhack/hacketyhack) running? Write a [new display service](DisplayServiceLibraries.md)? Get a new platform working? [Make progress in a major direction?](ScarpeRoadmap.md) Up to you.
 
-## Scarpe Architecture
+## The Bigger Picture
 
-* [Scarpe Architecture](ScarpeArchitecture.md)
+* [Scarpe Architecture](ScarpeArchitecture.md) - how does Scarpe work underneath?
+* [Feature Brainstorming](FeatureBrainstorming.md) - what do we want to add to Scarpe eventually?
 
 ## Philosophy
 
