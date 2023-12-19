@@ -22,6 +22,12 @@ Shoes3 had a bunch of drawables we don't support. A lot seem to have been added 
 * [Default values per-drawable for specific slots](DynamicDefaultsPerDrawablePerSlot.md) - it looks like Shoes3 used to allow pretty intricate default values; do we want the same?
 * [Shoes3 had a lot of styles on a lot of drawables](OldShoes3Styles.md) - we support some of them, but not all
 
+## Testing
+
+We're currently doing a lot with Shoes-Spec, but testing can be a huge, diverse topic.
+
+* [Shoes-Spec Convenience](ShoesSpecConvenience.md)
+
 ## Bigger Persistent Apps
 
 Old Shoes3 used to have a shared error console across multiple apps. You could use Shoes URLs to switch a window between Shoes apps. You could open multiple app windows from different Shoes apps and they could generally see each other and interact.
