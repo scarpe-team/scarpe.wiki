@@ -7,3 +7,5 @@ Shoes3 let you set up slightly more interesting fills - gradients and images. A 
 If you set the fill to a Ruby range, you'd get a gradient. If you set it to a string it assumed that was the filename for a tiled image fill.
 
 Presumably there are other possible fills, but those are what I see in Shoes3.
+
+[Older GH issue to explore this](https://github.com/scarpe-team/scarpe/issues/310)
