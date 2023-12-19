@@ -18,7 +18,6 @@ Shoes3 had a bunch of drawables we don't support. A lot seem to have been added 
 * Menubar drawable to support OS menubars
 * SVG drawable - was this even a good idea?
 * Graph/plot drawable
-
 * [Dynamic default values](DynamicDrawableDefaults.md) - there are some oddities in when Shoes3 would update visually based on defaults
 
 ## Bigger Persistent Apps
